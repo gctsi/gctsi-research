@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gctsi.org/sitemap.xml
+Sitemap: https://gctsi.org/sitemap-index.xml

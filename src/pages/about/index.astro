@@ -14,7 +14,7 @@ const schema = [
       "@type": "Person",
       "name": "Zhan He",
       "jobTitle": "PhD Candidate, Business Administration",
-      "affiliation": { "@type": "Organization", "name": "Universiti Malaya" }
+      "affiliation": { "@type": "Organization", "name": "Universiti Kebangsaan Malaysia (UKM)" }
     }
   },
   {
@@ -32,7 +32,7 @@ const schema = [
     "jobTitle": "PhD Candidate, Business Administration",
     "affiliation": {
       "@type": "Organization",
-      "name": "Universiti Malaya"
+      "name": "Universiti Kebangsaan Malaysia (UKM)"
     },
     "description": "Research Lead at GCTSI Research Group, specializing in financial market microstructure and commodity trading cost analysis."
   }
@@ -40,8 +40,8 @@ const schema = [
 ---
 
 <BaseLayout
-  title="About GCTSI Research Group"
-  description="Learn about the GCTSI Research Group, our mission to advance commodity spread transparency, and the team behind the Global Commodity TradFi Spread Index."
+  title="About GCTSI — Independent Commodity Spread Research Group"
+  description="GCTSI Research Group publishes quarterly bid-ask spread benchmarks for gold, silver and crude oil across 9 trading platforms. Learn about our mission, methodology, and research lead."
   schema={schema}
 >
   <div class="accent-bar"></div>
@@ -51,7 +51,7 @@ const schema = [
 
   <p>The GCTSI Research Group was established to bring independent, data-driven transparency to the cost of trading commodities across global platforms. Our mission is to measure, compare, and publish bid-ask spread data for gold, silver, and crude oil — the three most actively traded commodity instruments in the world — so that traders, researchers, and regulators can make better-informed decisions.</p>
 
-  <p>Bid-ask spreads represent a substantial but often hidden cost of trading. Unlike commissions or exchange fees, spreads fluctuate in real time and vary significantly between platforms. Many traders lack access to reliable, cross-platform spread comparisons. GCTSI addresses this gap by publishing a quarterly index that benchmarks spread efficiency across regulated brokers, ECN providers, and crypto-native derivatives exchanges.</p>
+  <p>Bid-ask spreads represent a substantial but often hidden cost of trading. Unlike commissions or exchange fees, spreads fluctuate in real time and vary significantly between platforms. Many traders lack access to reliable, cross-platform spread comparisons. GCTSI addresses this gap by publishing a <a href="/reports/">quarterly index</a> that benchmarks spread efficiency across regulated brokers, ECN providers, and crypto-native derivatives exchanges.</p>
 
   <p>We believe that transparency in execution costs benefits the entire market ecosystem. When traders can see which platforms offer the tightest spreads — and under what conditions — competitive pressure drives better pricing for all participants.</p>
 
@@ -59,7 +59,7 @@ const schema = [
 
   <h2>Research Lead</h2>
 
-  <p><strong>Zhan He</strong> is the Research Lead of the GCTSI Research Group. He is a PhD Candidate in Business Administration at Universiti Malaya, one of Southeast Asia's leading research universities. His doctoral research focuses on financial market microstructure, with particular emphasis on execution cost analysis in commodity markets and the convergence of traditional finance (TradFi) and crypto-native trading infrastructure.</p>
+  <p><strong>Zhan He</strong> is the Research Lead of the GCTSI Research Group. He is a PhD Candidate in Business Administration at Universiti Kebangsaan Malaysia (UKM), one of Southeast Asia's leading research universities. His doctoral research focuses on financial market microstructure, with particular emphasis on execution cost analysis in commodity markets and the convergence of traditional finance (TradFi) and crypto-native trading infrastructure.</p>
 
   <p>Prior to his doctoral work, Zhan He contributed to research on cross-border payment efficiency and foreign exchange market structure. His work at GCTSI applies academic rigor to a practical question: how much does it actually cost to trade commodities on different platforms, and how can that cost be measured consistently?</p>
 
@@ -86,4 +86,38 @@ const schema = [
   <h2>Data Source</h2>
 
   <p>All market spread data published by GCTSI is sourced from <a href="https://thepricechart.com">ThePriceChart.com</a>. ThePriceChart.com is an independent market monitoring platform that tracks real-time bid-ask spreads, funding rates, and price discrepancies across brokers and exchanges. It operates independently of GCTSI and is not affiliated with any of the platforms monitored in our reports.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Why Commodity Spread Transparency Matters</h2>
+
+  <p>For most retail commodity traders, the bid-ask spread is the single largest cost they pay — yet it receives far less attention than commissions or swap rates, which are prominently disclosed. Spreads are embedded in the price itself: the difference between the price you buy at and the price you could immediately sell at. On a $2,000 gold trade with a 30-pip spread, the hidden cost can exceed $6 before the position has moved a single tick.</p>
+
+  <p>This opacity has structural causes. Unlike commissions, which must be disclosed in regulatory documents, spreads are set dynamically by liquidity providers and can widen significantly during low-liquidity periods, news events, or market stress. A broker advertising a "typical spread of 0.15 pips" may routinely quote 0.8 pips during the London open. Without consistent, third-party measurement, traders have no reliable way to verify these claims.</p>
+
+  <p>The GCTSI index was designed to provide exactly that verification. By publishing a standardized, quarterly comparison of typical and peak spreads across both traditional forex brokers and crypto-native derivatives platforms, we give traders a consistent benchmark against which to evaluate their current execution costs.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Research Outputs</h2>
+
+  <p>GCTSI publishes quarterly research reports covering the three most actively traded commodity instruments with significant presence on both TradFi and crypto platforms:</p>
+
+  <ul>
+    <li><strong>XAUUSD</strong> — Gold / US Dollar, the world's most traded commodity instrument</li>
+    <li><strong>XAGUSD</strong> — Silver / US Dollar</li>
+    <li><strong>USOIL</strong> — WTI Crude Oil</li>
+  </ul>
+
+  <p>Each quarterly report includes a platform spread efficiency ranking, instrument-level spread data tables (typical spread, peak spread, and interquartile range), a structural analysis comparing CFD and perpetual contract spread behaviour, and a summary of any methodology changes or platform roster updates since the prior quarter.</p>
+
+  <p>Reports are published under a Creative Commons Attribution 4.0 International licence. Researchers, journalists, and traders are welcome to cite GCTSI data with attribution. For citation format guidance, see the <a href="/methodology/">Methodology page</a>. The most recent publication is the <a href="/reports/q1-2026/">Q1 2026 Global TradFi Spread Report</a>.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Contact</h2>
+
+  <p>For research enquiries, data questions, or methodology feedback, contact the GCTSI Research Group at <strong>research@gctsi.org</strong>. We aim to respond to substantive enquiries within five business days.</p>
+
+  <p>If you believe a data point in a GCTSI report is incorrect, please include the specific figure, the source you believe to be accurate, and the quarter in question. We investigate all corrections independently and publish errata where warranted.</p>
 </BaseLayout>

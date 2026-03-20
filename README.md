@@ -1,43 +1,31 @@
-# Astro Starter Kit: Minimal
+# GCTSI — Global Commodity TradFi Spread Index
 
-```sh
-npm create astro@latest -- --template minimal
-```
+**Website:** [gctsi.org](https://gctsi.org)
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Independent quarterly research publishing bid-ask spread benchmarks for gold (XAUUSD), silver (XAGUSD), and crude oil (USOIL) across 9 global trading platforms.
 
-## 🚀 Project Structure
+## Platforms Covered
 
-Inside of your Astro project, you'll see the following folders and files:
+**Crypto Exchanges:** Bybit, OKX, Bitget, Flipster, Binance, CoinEx  
+**Forex Brokers:** IG, Exness, FXCM
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
+## Research Lead
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+Zhan He — PhD Candidate, Business Administration, Graduate Business School, Universiti Kebangsaan Malaysia (UKM)
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+## Tech Stack
 
-Any static assets, like images, can be placed in the `public/` directory.
+- [Astro](https://astro.build/) v5 (SSG)
+- Cloudflare Pages
+- Schema.org structured data (ScholarlyArticle, Organization, FAQPage, BreadcrumbList)
+- Google Analytics 4 + Google Tag Manager
 
-## 🧞 Commands
+## Reports
 
-All commands are run from the root of the project, from a terminal:
+- [Q1 2026 Global TradFi Spread Report](https://gctsi.org/reports/q1-2026/)
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+## License
 
-## 👀 Want to learn more?
+Research reports are published under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Data sourced from [ThePriceChart.com](https://thepricechart.com).

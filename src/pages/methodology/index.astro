@@ -23,8 +23,8 @@ const schema = [
 ---
 
 <BaseLayout
-  title="GCTSI Index Methodology"
-  description="How the Global Commodity TradFi Spread Index measures bid-ask spreads across gold, silver, and crude oil trading platforms. Data collection, calculation, and limitations."
+  title="How GCTSI Measures Bid-Ask Spreads — Methodology"
+  description="Full methodology behind the GCTSI bid-ask spread index: platform selection, data collection from ThePriceChart.com, Spread Efficiency Score formula, and quarterly publication schedule."
   schema={schema}
 >
   <div class="accent-bar"></div>
@@ -68,11 +68,10 @@ const schema = [
 
   <ul>
     <li><strong>Regulated Forex Brokers:</strong> IG, Exness, FXCM</li>
-    <li><strong>Crypto Derivatives Exchanges:</strong> Bybit, OKX, Bitget, Flipster</li>
-    <li><strong>Multi-Asset Platforms:</strong> eToro, XM</li>
+    <li><strong>Crypto Exchanges:</strong> Bybit, OKX, Bitget, Flipster, Binance, CoinEx</li>
   </ul>
 
-  <p>Platforms may be added or removed between quarters if they begin or cease meeting the selection criteria. Any changes to the platform roster are disclosed in the corresponding quarterly report.</p>
+  <p>Platforms may be added or removed between quarters if they begin or cease meeting the selection criteria. Any changes to the platform roster are disclosed in the corresponding quarterly report. See the <a href="/reports/q1-2026/">Q1 2026 report</a> for the current platform roster and initial rankings.</p>
 
   <h2>Index Calculation</h2>
 
@@ -97,7 +96,7 @@ const schema = [
   <p>A critical methodological consideration is the structural difference between traditional CFD instruments and crypto-native USDT-settled perpetual contracts. These are fundamentally different products, even when they reference the same underlying asset:</p>
 
   <ul>
-    <li><strong>CFDs (IG, Exness, FXCM, eToro, XM):</strong> Priced against the USD spot rate. Spread is the primary execution cost on standard accounts. Positions have no funding rate; overnight financing is charged via swap rates.</li>
+    <li><strong>CFDs (IG, Exness, FXCM):</strong> Priced against the USD spot rate. Spread is the primary execution cost on standard accounts. Positions have no funding rate; overnight financing is charged via swap rates.</li>
     <li><strong>USDT-settled Perpetuals (Bybit, OKX, Bitget, Flipster):</strong> Priced against USDT. Spread exists alongside maker/taker trading fees (typically 0.02%–0.06%). Positions incur periodic funding rate payments (typically every 8 hours).</li>
   </ul>
 
@@ -136,4 +135,6 @@ const schema = [
   <p>ThePriceChart.com operates independently of GCTSI. The two entities have no commercial relationship; GCTSI uses ThePriceChart.com as a data source in the same way that academic researchers cite publicly available data sets. GCTSI does not have preferential access to ThePriceChart.com data, and the data used in GCTSI reports is consistent with what any user of ThePriceChart.com can access.</p>
 
   <p>For questions about the data collection methodology of ThePriceChart.com itself, visit <a href="https://thepricechart.com">thepricechart.com</a>.</p>
+
+  <p>For information about the GCTSI Research Group and the team responsible for this index, visit the <a href="/about/">About page</a>.</p>
 </BaseLayout>
