@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "GCTSI — Global Commodity TradFi Spread Index",
+    "url": "https://gctsi.org",
+    "description": "Independent quarterly research on bid-ask spread transparency across gold, silver, and crude oil trading platforms worldwide.",
+    "publisher": { "@id": "https://gctsi.org/#organization" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gctsi.org/#organization",
+    "name": "GCTSI Research Group",
+    "url": "https://gctsi.org",
+    "description": "Independent research group publishing quarterly commodity spread index reports",
+    "founder": {
+      "@type": "Person",
+      "name": "Zhan He",
+      "jobTitle": "PhD Candidate, Business Administration",
+      "affiliation": { "@type": "Organization", "name": "Universiti Malaya" }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the Global Commodity TradFi Spread Index (GCTSI)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "GCTSI measures the bid-ask spread efficiency of gold, silver, and crude oil across major traditional finance (TradFi) and crypto-native trading platforms. It publishes quarterly reports comparing spread costs to help traders and researchers assess platform transparency."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What assets does GCTSI cover?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "GCTSI currently covers three commodity instruments: XAUUSD (gold), XAGUSD (silver), and USOIL (WTI crude oil). These represent the most actively traded commodity pairs across both traditional forex brokers and crypto derivatives exchanges."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where does GCTSI get its spread data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "All market spread data is sourced from ThePriceChart.com, an independent market monitoring platform that tracks real-time bid-ask spreads across multiple brokers and exchanges."
+        }
+      }
+    ]
+  }
+];
+---
+
+<BaseLayout
+  title="Global Commodity TradFi Spread Index — GCTSI"
+  description="Independent quarterly research on bid-ask spread transparency across gold, silver, and crude oil trading platforms worldwide."
+  schema={schema}
+>
+  <div class="accent-bar"></div>
+  <h1>The Global Commodity TradFi Spread Index</h1>
+  <p class="subtitle">Independent quarterly research on bid-ask spread transparency across gold, silver, and crude oil trading platforms worldwide.</p>
+
+  <p class="cta"><a href="/reports/q1-2026/">Read the Q1 2026 Report &rarr;</a></p>
+
+  <hr class="section-divider" />
+
+  <h2>What is GCTSI?</h2>
+
+  <p>GCTSI measures the bid-ask spread efficiency of gold, silver, and crude oil across major traditional finance (TradFi) and crypto-native trading platforms. The index provides an independent, data-driven benchmark that allows traders, researchers, and regulators to compare the true cost of execution across different venues.</p>
+
+  <p>Bid-ask spreads are one of the most significant — yet frequently opaque — costs in commodity trading. While brokers and exchanges compete on headline features such as leverage ratios and fee schedules, the spread a trader actually pays at execution often tells a different story. GCTSI exists to quantify that story with transparent, quarterly data.</p>
+
+  <p>The index is constructed from real-time spread observations collected by <a href="https://thepricechart.com">ThePriceChart.com</a>, an independent market monitoring platform. Each quarterly report analyzes typical and peak-hour spreads across nine platforms, spanning regulated forex brokers, ECN providers, and cryptocurrency derivatives exchanges that offer commodity-pegged perpetual contracts.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Latest Report: Q1 2026</h2>
+
+  <p>In Q1 2026, GCTSI analyzed bid-ask spreads for XAUUSD, XAGUSD, and USOIL across nine platforms. Key findings include the continued tightening of gold spreads on ECN-model brokers, with Exness recording typical spreads as low as 0.2 points per troy ounce. Crypto-native exchanges showed competitive but wider spreads, reflecting structural differences in USDT-settled perpetual contracts versus traditional CFD instruments.</p>
+
+  <p>The report introduces a new Platform Spread Efficiency Ranking, placing platforms on a standardized scale that accounts for both typical and peak-hour widening behavior.</p>
+
+  <p class="cta"><a href="/reports/q1-2026/">Read the Full Q1 2026 Report &rarr;</a></p>
+
+  <hr class="section-divider" />
+
+  <h2>Covered Assets</h2>
+
+  <ul>
+    <li><strong>XAUUSD</strong> — Gold vs. US Dollar. The world's most traded precious metal pair, used as a benchmark for safe-haven demand and inflation hedging.</li>
+    <li><strong>XAGUSD</strong> — Silver vs. US Dollar. A higher-volatility precious metal pair with significant industrial demand alongside investment flows.</li>
+    <li><strong>USOIL</strong> — WTI Crude Oil. The primary benchmark for North American crude oil pricing, widely traded via CFDs and futures-linked perpetual contracts.</li>
+  </ul>
+
+  <hr class="section-divider" />
+
+  <h2>Covered Platforms</h2>
+
+  <p>GCTSI tracks spread data across nine platforms, selected to represent a cross-section of the global commodity trading landscape:</p>
+
+  <ul>
+    <li><strong>Regulated Forex Brokers:</strong> IG, Exness, FXCM</li>
+    <li><strong>Crypto Derivatives Exchanges:</strong> Bybit, OKX, Bitget, Flipster</li>
+    <li><strong>Multi-Asset Platforms:</strong> eToro, XM</li>
+  </ul>
+
+  <p>Platform selection criteria and methodology are detailed on the <a href="/methodology/">Methodology</a> page.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Data Source</h2>
+
+  <p>All spread data published by GCTSI is sourced from <a href="https://thepricechart.com">ThePriceChart.com</a>, an independent market monitoring platform that tracks real-time bid-ask spreads, funding rates, and price discrepancies across brokers and exchanges. ThePriceChart.com operates independently of GCTSI and is not affiliated with any of the platforms monitored.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Research Lead</h2>
+
+  <p>GCTSI research is led by <strong>Zhan He</strong>, a PhD Candidate in Business Administration at Universiti Malaya, specializing in financial market microstructure and commodity trading cost analysis. The research group operates independently with no commercial relationships with the platforms it covers.</p>
+
+  <p>For questions about the index methodology or published reports, see the <a href="/about/">About</a> page.</p>
+</BaseLayout>

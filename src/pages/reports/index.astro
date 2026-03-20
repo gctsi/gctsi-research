@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/global.css';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "GCTSI Reports Archive",
+    "description": "All published Global Commodity TradFi Spread Index reports.",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://gctsi.org/reports/q1-2026/",
+        "name": "Q1 2026 Global TradFi Spread Report"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gctsi.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Reports", "item": "https://gctsi.org/reports/" }
+    ]
+  }
+];
+---
+
+<BaseLayout
+  title="Reports Archive — GCTSI"
+  description="All published GCTSI quarterly reports on commodity bid-ask spread transparency across gold, silver, and crude oil trading platforms."
+  schema={schema}
+>
+  <div class="accent-bar"></div>
+  <h1>Reports Archive</h1>
+  <p class="subtitle">All published GCTSI quarterly reports, sorted by most recent.</p>
+
+  <div class="report-entry">
+    <p class="report-date">March 2026</p>
+    <h3><a href="/reports/q1-2026/">Q1 2026 Global TradFi Spread Report</a></h3>
+    <p>Bid-ask spread analysis for XAUUSD, XAGUSD, and USOIL across nine trading platforms, including the first GCTSI Platform Spread Efficiency Ranking.</p>
+    <a href="/reports/q1-2026/">Read the full report &rarr;</a>
+  </div>
+</BaseLayout>

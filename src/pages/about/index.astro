@@ -1,0 +1,89 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/global.css';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gctsi.org/#organization",
+    "name": "GCTSI Research Group",
+    "url": "https://gctsi.org",
+    "description": "Independent research group publishing quarterly commodity spread index reports",
+    "founder": {
+      "@type": "Person",
+      "name": "Zhan He",
+      "jobTitle": "PhD Candidate, Business Administration",
+      "affiliation": { "@type": "Organization", "name": "Universiti Malaya" }
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gctsi.org/" },
+      { "@type": "ListItem", "position": 2, "name": "About", "item": "https://gctsi.org/about/" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zhan He",
+    "jobTitle": "PhD Candidate, Business Administration",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Universiti Malaya"
+    },
+    "description": "Research Lead at GCTSI Research Group, specializing in financial market microstructure and commodity trading cost analysis."
+  }
+];
+---
+
+<BaseLayout
+  title="About GCTSI Research Group"
+  description="Learn about the GCTSI Research Group, our mission to advance commodity spread transparency, and the team behind the Global Commodity TradFi Spread Index."
+  schema={schema}
+>
+  <div class="accent-bar"></div>
+  <h1>About GCTSI Research Group</h1>
+
+  <h2>Mission</h2>
+
+  <p>The GCTSI Research Group was established to bring independent, data-driven transparency to the cost of trading commodities across global platforms. Our mission is to measure, compare, and publish bid-ask spread data for gold, silver, and crude oil — the three most actively traded commodity instruments in the world — so that traders, researchers, and regulators can make better-informed decisions.</p>
+
+  <p>Bid-ask spreads represent a substantial but often hidden cost of trading. Unlike commissions or exchange fees, spreads fluctuate in real time and vary significantly between platforms. Many traders lack access to reliable, cross-platform spread comparisons. GCTSI addresses this gap by publishing a quarterly index that benchmarks spread efficiency across regulated brokers, ECN providers, and crypto-native derivatives exchanges.</p>
+
+  <p>We believe that transparency in execution costs benefits the entire market ecosystem. When traders can see which platforms offer the tightest spreads — and under what conditions — competitive pressure drives better pricing for all participants.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Research Lead</h2>
+
+  <p><strong>Zhan He</strong> is the Research Lead of the GCTSI Research Group. He is a PhD Candidate in Business Administration at Universiti Malaya, one of Southeast Asia's leading research universities. His doctoral research focuses on financial market microstructure, with particular emphasis on execution cost analysis in commodity markets and the convergence of traditional finance (TradFi) and crypto-native trading infrastructure.</p>
+
+  <p>Prior to his doctoral work, Zhan He contributed to research on cross-border payment efficiency and foreign exchange market structure. His work at GCTSI applies academic rigor to a practical question: how much does it actually cost to trade commodities on different platforms, and how can that cost be measured consistently?</p>
+
+  <p>Zhan He oversees all aspects of the GCTSI index, including data collection methodology, platform selection criteria, statistical analysis, and report publication. All GCTSI reports are reviewed for methodological consistency before publication.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Methodology Overview</h2>
+
+  <p>GCTSI uses a standardized methodology to collect and compare bid-ask spreads across platforms. Spread observations are sourced from <a href="https://thepricechart.com">ThePriceChart.com</a>, an independent market monitoring platform, and analyzed across typical trading hours and peak-volatility sessions.</p>
+
+  <p>The index covers three asset classes (XAUUSD, XAGUSD, USOIL) and nine platforms spanning regulated forex brokers and crypto derivatives exchanges. For a detailed description of the data collection process, calculation methodology, and limitations, see the <a href="/methodology/">full Methodology page</a>.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Independence Statement</h2>
+
+  <p>GCTSI has no commercial relationship with any of the platforms it covers. The research group does not receive compensation, sponsorship, or preferential data access from any broker, exchange, or financial institution included in its reports. Platform rankings are determined solely by observed spread data.</p>
+
+  <p>GCTSI does not offer trading advice, broker recommendations, or affiliate referrals. Our reports are intended for informational and research purposes only.</p>
+
+  <hr class="section-divider" />
+
+  <h2>Data Source</h2>
+
+  <p>All market spread data published by GCTSI is sourced from <a href="https://thepricechart.com">ThePriceChart.com</a>. ThePriceChart.com is an independent market monitoring platform that tracks real-time bid-ask spreads, funding rates, and price discrepancies across brokers and exchanges. It operates independently of GCTSI and is not affiliated with any of the platforms monitored in our reports.</p>
+</BaseLayout>

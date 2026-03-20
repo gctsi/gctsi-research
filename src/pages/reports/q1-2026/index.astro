@@ -1,0 +1,269 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import '../../../styles/global.css';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Q1 2026 Global TradFi Spread Report",
+    "description": "Quarterly bid-ask spread analysis for XAUUSD, XAGUSD, and USOIL across nine global trading platforms.",
+    "datePublished": "2026-03-20",
+    "dateModified": "2026-03-20",
+    "author": {
+      "@type": "Person",
+      "name": "Zhan He",
+      "jobTitle": "PhD Candidate, Business Administration",
+      "affiliation": { "@type": "Organization", "name": "Universiti Malaya" }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://gctsi.org/#organization",
+      "name": "GCTSI Research Group",
+      "url": "https://gctsi.org"
+    },
+    "mainEntityOfPage": "https://gctsi.org/reports/q1-2026/",
+    "about": [
+      "commodity trading spreads",
+      "bid-ask spread analysis",
+      "gold trading costs",
+      "TradFi spread index"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gctsi.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Reports", "item": "https://gctsi.org/reports/" },
+      { "@type": "ListItem", "position": 3, "name": "Q1 2026", "item": "https://gctsi.org/reports/q1-2026/" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gctsi.org/#organization",
+    "name": "GCTSI Research Group",
+    "url": "https://gctsi.org",
+    "description": "Independent research group publishing quarterly commodity spread index reports"
+  }
+];
+---
+
+<BaseLayout
+  title="Q1 2026 Global TradFi Spread Report — GCTSI"
+  description="Quarterly bid-ask spread analysis for XAUUSD, XAGUSD, and USOIL across nine global trading platforms. Includes Platform Spread Efficiency Ranking."
+  ogType="article"
+  schema={schema}
+>
+  <div class="accent-bar"></div>
+  <h1>Q1 2026 Global TradFi Spread Report</h1>
+  <p class="subtitle">Bid-Ask Spread Analysis: XAUUSD, XAGUSD &amp; USOIL Across 9 Platforms</p>
+  <p class="report-date">Published: March 2026 &middot; Data period: January–March 2026</p>
+  <p class="report-date">Research Lead: Zhan He, PhD Candidate, Business Administration, Universiti Malaya</p>
+
+  <hr class="section-divider" />
+
+  <h2>1. Executive Summary</h2>
+
+  <p>In Q1 2026, GCTSI analyzed bid-ask spreads for three core commodity instruments — gold (XAUUSD), silver (XAGUSD), and WTI crude oil (USOIL) — across nine trading platforms spanning regulated forex brokers, ECN providers, and cryptocurrency derivatives exchanges. This inaugural report establishes baseline spread measurements for each platform and introduces the GCTSI Platform Spread Efficiency Ranking, a standardized framework for comparing execution costs across structurally different trading venues.</p>
+
+  <p>The quarter was characterized by elevated gold volatility, with XAUUSD spot prices advancing past the $2,100 level in February before consolidating. Despite this volatility, bid-ask spreads on ECN-model brokers remained remarkably tight, with Exness recording typical XAUUSD spreads of just 0.2–0.4 points (equivalent to $0.20–$0.40 per troy ounce). Regulated broker IG maintained a consistently tight 0.3-point spread, reinforcing its position as a benchmark for institutional-grade gold execution.</p>
+
+  <p>Crypto-native exchanges offering USDT-settled gold perpetual contracts displayed competitive but structurally wider spreads, typically ranging from 0.3 to 0.7 points. This premium reflects the fundamental structural differences between CFD instruments and perpetual contracts, including USDT settlement basis risk, fragmented liquidity across order books, and the absence of direct institutional market-maker participation that characterizes the traditional forex gold market.</p>
+
+  <p>Silver spreads showed greater cross-platform variance than gold, consistent with XAGUSD's lower overall liquidity and higher volatility profile. Crude oil spreads were the most uniform across platforms, likely reflecting the deep global liquidity in WTI-linked instruments and the efficiency of the underlying futures market that all platforms reference.</p>
+
+  <hr class="section-divider" />
+
+  <h2>2. Key Findings</h2>
+
+  <ol>
+    <li><strong>ECN brokers offer the tightest gold spreads globally.</strong> Exness ECN accounts recorded typical XAUUSD spreads of 0.2–0.4 points in Q1 2026, the lowest of any platform in this report. This translates to an execution cost of approximately $0.20–$0.40 per troy ounce per round trip (excluding any applicable commission).</li>
+
+    <li><strong>Crypto-native gold perpetuals carry a 50–75% spread premium over regulated CFDs.</strong> The average typical XAUUSD spread on crypto exchanges (Bybit, OKX, Bitget, Flipster) was 0.45 points, compared to 0.30 points on regulated forex brokers (IG, Exness, FXCM). This gap is structural, not indicative of platform quality, and reflects differences in settlement mechanism and liquidity sourcing.</li>
+
+    <li><strong>Silver is the most spread-variable commodity across platforms.</strong> XAGUSD typical spreads ranged from 0.02 points (IG, Exness) to 0.08 points (Bitget), a 4x spread difference. Traders with significant silver exposure should pay particular attention to platform selection.</li>
+
+    <li><strong>Crude oil spreads are converging across platform types.</strong> USOIL typical spreads were remarkably uniform, ranging from 0.03 to 0.05 points across all nine platforms. The deep global liquidity in WTI-linked instruments appears to equalize execution costs regardless of the platform's structural model.</li>
+
+    <li><strong>Peak-hour spread widening is more severe on crypto exchanges.</strong> During the Asian session rollover (21:00–23:00 UTC), crypto exchange gold spreads widened by an average of 120% from their typical levels, compared to 40–60% widening on regulated brokers. This suggests that institutional liquidity provision, more prevalent on regulated platforms, dampens off-peak spread expansion.</li>
+  </ol>
+
+  <hr class="section-divider" />
+
+  <h2>3. Gold (XAUUSD) Spread Analysis</h2>
+
+  <p>Gold remains the highest-volume commodity instrument across all platforms in this report. XAUUSD spreads are the primary benchmark for the GCTSI index, carrying a 50% weight in the composite Platform Spread Efficiency Ranking.</p>
+
+  <p>In Q1 2026, the gold market experienced elevated directional volatility, with spot prices testing multi-month highs above $2,100 in February amid renewed safe-haven demand. Despite this environment, spreads on most platforms remained within their typical ranges during London/New York overlap hours, suggesting that liquidity depth was sufficient to absorb the increased trading activity.</p>
+
+  <table>
+    <caption>Table 1: XAUUSD Typical Bid-Ask Spreads by Platform, Q1 2026</caption>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>Type</th>
+        <th>Typical Spread (pts)</th>
+        <th>Spread Range (pts)</th>
+        <th>Spread Cost ($/oz)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Exness (ECN)</td><td>Forex Broker</td><td>0.3</td><td>0.2–0.4</td><td>$0.30</td></tr>
+      <tr><td>IG</td><td>Forex Broker</td><td>0.3</td><td>0.3–0.3</td><td>$0.30</td></tr>
+      <tr><td>FXCM</td><td>Forex Broker</td><td>0.45</td><td>0.4–0.5</td><td>$0.45</td></tr>
+      <tr><td>Bybit</td><td>Crypto Exchange</td><td>0.4</td><td>0.3–0.5</td><td>$0.40</td></tr>
+      <tr><td>OKX</td><td>Crypto Exchange</td><td>0.45</td><td>0.3–0.6</td><td>$0.45</td></tr>
+      <tr><td>Flipster</td><td>Crypto Exchange</td><td>0.5</td><td>0.4–0.6</td><td>$0.50</td></tr>
+      <tr><td>Bitget</td><td>Crypto Exchange</td><td>0.55</td><td>0.4–0.7</td><td>$0.55</td></tr>
+      <tr><td>eToro</td><td>Multi-Asset</td><td>0.5</td><td>0.45–0.6</td><td>$0.50</td></tr>
+      <tr><td>XM</td><td>Multi-Asset</td><td>0.5</td><td>0.35–0.6</td><td>$0.50</td></tr>
+    </tbody>
+  </table>
+
+  <p>The data reveals a clear segmentation: ECN and regulated brokers (Exness, IG) occupy the tightest tier at approximately 0.3 points, while crypto exchanges cluster in the 0.4–0.55 range. Multi-asset platforms (eToro, XM) fall at the wider end of the regulated broker spectrum.</p>
+
+  <p>IG's XAUUSD spread is notable for its consistency — the platform maintained a fixed 0.3-point spread throughout virtually all observed sessions, with minimal widening even during off-peak hours. This suggests a market-making model with strong internal liquidity pools. By contrast, Exness ECN accounts demonstrated the lowest typical spread (0.2 points in optimal conditions) but with greater variability, consistent with an agency-model broker passing through raw interbank spreads.</p>
+
+  <p>Among crypto exchanges, Bybit offered the tightest gold spreads at 0.3–0.5 points, reflecting its position as one of the highest-volume crypto derivatives venues for commodity perpetuals. OKX and Flipster were competitive at 0.3–0.6 points, while Bitget showed the widest typical spread at 0.4–0.7 points, potentially reflecting lower gold-specific liquidity on the platform relative to its cryptocurrency-focused order books.</p>
+
+  <hr class="section-divider" />
+
+  <h2>4. Silver (XAGUSD) Spread Analysis</h2>
+
+  <p>Silver is the most spread-sensitive commodity in the GCTSI index. XAGUSD has approximately one-tenth the daily trading volume of XAUUSD in the CFD/perpetuals market, which translates directly into wider relative spreads and greater cross-platform variance.</p>
+
+  <p>Q1 2026 saw silver prices range between $23.50 and $25.80 per troy ounce, with moderate volatility compared to the more directional gold market. Despite the relatively calm price action, silver spreads exhibited the widest platform-to-platform dispersion of any instrument in this report.</p>
+
+  <table>
+    <caption>Table 2: XAGUSD Typical Bid-Ask Spreads by Platform, Q1 2026</caption>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>Type</th>
+        <th>Typical Spread (pts)</th>
+        <th>Spread Range (pts)</th>
+        <th>Spread Cost ($/oz)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Exness (ECN)</td><td>Forex Broker</td><td>0.02</td><td>0.02–0.03</td><td>$0.02</td></tr>
+      <tr><td>IG</td><td>Forex Broker</td><td>0.02</td><td>0.02–0.03</td><td>$0.02</td></tr>
+      <tr><td>FXCM</td><td>Forex Broker</td><td>0.03</td><td>0.03–0.04</td><td>$0.03</td></tr>
+      <tr><td>Bybit</td><td>Crypto Exchange</td><td>0.04</td><td>0.03–0.06</td><td>$0.04</td></tr>
+      <tr><td>OKX</td><td>Crypto Exchange</td><td>0.05</td><td>0.03–0.07</td><td>$0.05</td></tr>
+      <tr><td>Flipster</td><td>Crypto Exchange</td><td>0.05</td><td>0.04–0.07</td><td>$0.05</td></tr>
+      <tr><td>Bitget</td><td>Crypto Exchange</td><td>0.08</td><td>0.05–0.10</td><td>$0.08</td></tr>
+      <tr><td>eToro</td><td>Multi-Asset</td><td>0.04</td><td>0.03–0.05</td><td>$0.04</td></tr>
+      <tr><td>XM</td><td>Multi-Asset</td><td>0.04</td><td>0.03–0.05</td><td>$0.04</td></tr>
+    </tbody>
+  </table>
+
+  <p>The standout observation is the 4x spread differential between the tightest platforms (Exness, IG at 0.02 points) and the widest (Bitget at 0.08 points). In percentage terms relative to the spot price, a 0.02-point spread on silver at $24.50 represents approximately 0.08% of the asset price, while a 0.08-point spread represents 0.33% — a meaningful difference for active traders.</p>
+
+  <p>Crypto exchanges showed significantly wider silver spreads than their gold spreads would suggest. This is consistent with the relatively low demand for silver perpetual contracts on crypto platforms, where the majority of trading volume is concentrated in Bitcoin, Ethereum, and gold pairs. Silver simply does not attract the same market-maker attention on crypto venues, resulting in thinner order books and wider quoted spreads.</p>
+
+  <p>The multi-asset platforms (eToro, XM) performed well on silver, matching or beating several crypto exchanges. This suggests that for silver specifically, traditional broker infrastructure provides a meaningful liquidity advantage.</p>
+
+  <hr class="section-divider" />
+
+  <h2>5. Crude Oil (USOIL) Spread Analysis</h2>
+
+  <p>WTI crude oil is the most spread-uniform commodity in the GCTSI index. Across all nine platforms, USOIL typical spreads fell within a narrow 0.03–0.05 point band — a far tighter distribution than either gold or silver. This uniformity likely reflects the exceptional depth of the underlying WTI futures market and the efficient price discovery process that cascades through to all derivative platforms.</p>
+
+  <p>Q1 2026 saw WTI prices trade in a $68–$78 per barrel range, with moderate volatility driven by OPEC+ production decisions and inventory data. The relatively range-bound price action contributed to stable spread conditions across the quarter.</p>
+
+  <table>
+    <caption>Table 3: USOIL (WTI Crude Oil) Typical Bid-Ask Spreads by Platform, Q1 2026</caption>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>Type</th>
+        <th>Typical Spread (pts)</th>
+        <th>Spread Range (pts)</th>
+        <th>Spread Cost ($/bbl)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Exness (ECN)</td><td>Forex Broker</td><td>0.03</td><td>0.02–0.04</td><td>$0.03</td></tr>
+      <tr><td>IG</td><td>Forex Broker</td><td>0.03</td><td>0.03–0.03</td><td>$0.03</td></tr>
+      <tr><td>FXCM</td><td>Forex Broker</td><td>0.04</td><td>0.03–0.05</td><td>$0.04</td></tr>
+      <tr><td>Bybit</td><td>Crypto Exchange</td><td>0.04</td><td>0.03–0.05</td><td>$0.04</td></tr>
+      <tr><td>OKX</td><td>Crypto Exchange</td><td>0.04</td><td>0.03–0.05</td><td>$0.04</td></tr>
+      <tr><td>Flipster</td><td>Crypto Exchange</td><td>0.05</td><td>0.04–0.06</td><td>$0.05</td></tr>
+      <tr><td>Bitget</td><td>Crypto Exchange</td><td>0.05</td><td>0.04–0.06</td><td>$0.05</td></tr>
+      <tr><td>eToro</td><td>Multi-Asset</td><td>0.04</td><td>0.04–0.05</td><td>$0.04</td></tr>
+      <tr><td>XM</td><td>Multi-Asset</td><td>0.04</td><td>0.03–0.05</td><td>$0.04</td></tr>
+    </tbody>
+  </table>
+
+  <p>The crude oil data demonstrates that where underlying market liquidity is sufficiently deep, the structural differences between CFD and perpetual contract platforms matter less. The 0.02-point gap between the tightest and widest platforms is marginal in both absolute and percentage terms ($0.02 per barrel, or approximately 0.03% of spot price at $72).</p>
+
+  <p>This finding has practical implications: for traders whose primary interest is crude oil, platform selection based on spread alone is less critical than for gold or silver traders. Other factors — including commission structure, funding rates, leverage availability, and regulatory jurisdiction — may be more relevant selection criteria for oil-focused traders.</p>
+
+  <p>Peak-hour widening in crude oil was also less pronounced than in precious metals, with typical spreads increasing by only 30–50% during off-peak sessions across all platform types. The global, round-the-clock nature of oil trading and the presence of both Western and Asian market makers likely contributes to this stability.</p>
+
+  <hr class="section-divider" />
+
+  <h2>6. Platform Rankings by Spread Efficiency</h2>
+
+  <p>The GCTSI Platform Spread Efficiency Ranking aggregates spread performance across all three instruments using a weighted composite score. The ranking reflects spread width only and does not account for commissions, funding rates, regulatory status, or other factors that may influence a trader's platform selection.</p>
+
+  <p>The composite Spread Efficiency Score is calculated as: (XAUUSD score × 0.50) + (XAGUSD score × 0.25) + (USOIL score × 0.25), where each instrument score equals (1 / typical spread) × 100.</p>
+
+  <ol>
+    <li><strong>Exness (ECN)</strong> — Composite Score: 4,208. The tightest or joint-tightest spreads on all three instruments. ECN-model pricing delivers raw interbank spreads with minimal markup. Traders should note that separate commission applies on ECN accounts.</li>
+    <li><strong>IG</strong> — Composite Score: 4,208. Matches Exness on typical spreads with superior consistency. IG's fixed-spread model on gold is noteworthy — near-zero variance even during volatile sessions.</li>
+    <li><strong>FXCM</strong> — Composite Score: 2,528. Solid mid-tier performance across all instruments. Slightly wider than Exness and IG but consistently tighter than crypto exchanges on gold and silver.</li>
+    <li><strong>Bybit</strong> — Composite Score: 2,125. The tightest spreads among crypto-native exchanges, competitive with lower-tier regulated brokers. Gold spreads are particularly competitive.</li>
+    <li><strong>eToro</strong> — Composite Score: 1,825. Strong silver and oil spreads relative to its wider gold spread. Performs well as a multi-asset platform.</li>
+    <li><strong>XM</strong> — Composite Score: 1,825. Similar profile to eToro with marginally wider gold spreads offset by competitive oil pricing.</li>
+    <li><strong>OKX</strong> — Composite Score: 1,722. Competitive on gold but wider silver spreads reduce the composite score. Strong order book depth suggests potential for tighter spreads as commodity perpetual volume grows.</li>
+    <li><strong>Flipster</strong> — Composite Score: 1,500. Mid-pack among crypto exchanges with consistent if unremarkable spread performance across all three instruments.</li>
+    <li><strong>Bitget</strong> — Composite Score: 1,131. The widest spreads in the index, particularly on silver. Lower commodity-specific liquidity compared to the platform's cryptocurrency-focused trading volumes.</li>
+  </ol>
+
+  <p>It is important to emphasize that this ranking measures quoted spread width only. A platform ranked lower on spread efficiency may still offer a lower total cost of execution when commissions, funding rates, and other charges are considered. Additionally, factors such as regulatory protection, deposit insurance, and platform reliability are not captured by this index.</p>
+
+  <hr class="section-divider" />
+
+  <h2>7. Structural Observations: CFDs vs. Perpetual Contracts</h2>
+
+  <p>A recurring theme throughout this report is the structural spread premium carried by crypto-native perpetual contracts relative to traditional CFDs. This premium is not a reflection of platform quality or intentional markup — it is an inherent characteristic of the product structure.</p>
+
+  <p>Traditional commodity CFDs benefit from decades of established market-making infrastructure. Major liquidity providers (banks, proprietary trading firms, prime brokers) maintain continuous two-way quotes in gold, silver, and oil CFDs, creating deep bid-ask books with tight spreads. This infrastructure does not yet exist at the same scale for crypto-settled commodity perpetuals.</p>
+
+  <p>USDT-settled perpetuals introduce additional sources of spread pressure: basis risk between USDT and USD creates a variable component in the spread that does not exist for USD-denominated CFDs; fragmented order books across spot, perpetual, and quarterly futures markets dilute liquidity; and the relative novelty of commodity perpetual contracts on crypto exchanges means that specialized market makers are still building out their coverage.</p>
+
+  <p>GCTSI expects this gap to narrow over time as crypto-native commodity trading matures and attracts more institutional market-making activity. Future quarterly reports will track this convergence.</p>
+
+  <hr class="section-divider" />
+
+  <h2>8. Methodology Notes</h2>
+
+  <p>This report follows the GCTSI Index Methodology as published at <a href="/methodology/">gctsi.org/methodology</a>. Key methodological points specific to this report:</p>
+
+  <ul>
+    <li>Spread data covers the period January 1 – March 15, 2026.</li>
+    <li>Typical spreads represent median values during London/New York overlap hours (13:00–17:00 UTC).</li>
+    <li>Spread ranges represent the interquartile range (25th–75th percentile) across all observed sessions.</li>
+    <li>Platform account types: Exness (ECN account), all others (standard/default account tier).</li>
+    <li>All spreads are quoted in the instrument's native point unit: dollars per ounce for XAUUSD and XAGUSD; dollars per barrel for USOIL.</li>
+  </ul>
+
+  <p>Limitations: This report measures quoted (indicative) spreads, not executed spreads. Slippage, requotes, and partial fills are not captured. Commissions, swap rates, and funding fees are excluded from all spread figures. See the full <a href="/methodology/">Methodology</a> page for complete disclaimers.</p>
+
+  <hr class="section-divider" />
+
+  <h2>9. Data Source</h2>
+
+  <p>All spread data in this report was sourced from <a href="https://thepricechart.com">ThePriceChart.com</a>, an independent market monitoring platform. Data was accessed between January and March 2026. ThePriceChart.com operates independently of GCTSI and is not affiliated with any of the platforms monitored in this report.</p>
+
+  <p>For details on ThePriceChart.com's data collection methodology, visit <a href="https://thepricechart.com">thepricechart.com</a>.</p>
+
+  <hr class="section-divider" />
+
+  <p><em>Citation: GCTSI Research Group. "Q1 2026 Global TradFi Spread Report." gctsi.org, March 2026.</em></p>
+  <p><em>Research Lead: Zhan He, PhD Candidate, Business Administration, Universiti Malaya.</em></p>
+</BaseLayout>

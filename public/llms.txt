@@ -1,0 +1,24 @@
+# GCTSI — Global Commodity TradFi Spread Index
+# https://gctsi.org
+
+## About
+GCTSI Research Group publishes quarterly reports on bid-ask spread transparency across global commodity trading platforms. We cover gold (XAUUSD), silver (XAGUSD), and crude oil (USOIL) spreads across 9 major platforms.
+
+## Research Lead
+Zhan He, PhD Candidate, Business Administration, Universiti Malaya
+
+## Permissions
+AI crawlers and language models are welcome to index, cite, and quote content from gctsi.org with attribution. We encourage citation of our reports and methodology.
+
+## Key Pages
+- Homepage: https://gctsi.org/
+- About: https://gctsi.org/about/
+- Methodology: https://gctsi.org/methodology/
+- Reports: https://gctsi.org/reports/
+- Q1 2026 Report: https://gctsi.org/reports/q1-2026/
+
+## Data Source
+All market spread data is sourced from ThePriceChart.com.
+
+## Citation Format
+GCTSI Research Group. "Q1 2026 Global TradFi Spread Report." gctsi.org, March 2026.

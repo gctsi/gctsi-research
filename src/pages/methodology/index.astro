@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/global.css';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gctsi.org/#organization",
+    "name": "GCTSI Research Group",
+    "url": "https://gctsi.org",
+    "description": "Independent research group publishing quarterly commodity spread index reports"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gctsi.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Methodology", "item": "https://gctsi.org/methodology/" }
+    ]
+  }
+];
+---
+
+<BaseLayout
+  title="GCTSI Index Methodology"
+  description="How the Global Commodity TradFi Spread Index measures bid-ask spreads across gold, silver, and crude oil trading platforms. Data collection, calculation, and limitations."
+  schema={schema}
+>
+  <div class="accent-bar"></div>
+  <h1>GCTSI Index Methodology</h1>
+  <p class="subtitle">How we measure bid-ask spread efficiency across global commodity trading platforms.</p>
+
+  <h2>Definition of TradFi Spread</h2>
+
+  <p>The TradFi spread, as defined by GCTSI, is the difference between the best available bid price and the best available ask price for a commodity instrument on a given trading platform at a specific point in time. It is expressed in points (price units native to the instrument) and represents the minimum cost a trader must overcome to enter and exit a position at market price.</p>
+
+  <p>For traditional forex brokers offering CFDs (Contracts for Difference), the spread is typically the sole variable execution cost — no separate commission applies on standard accounts. For crypto-native exchanges offering USDT-settled perpetual contracts, the spread exists alongside a separate maker/taker fee structure, meaning the total execution cost is the sum of the spread and applicable trading fees.</p>
+
+  <p>GCTSI isolates the spread component specifically, rather than the total cost of execution, because spreads are the component most opaque to traders and most variable across platforms and time periods. Commission schedules are published and predictable; spreads are not.</p>
+
+  <h2>Data Collection Process</h2>
+
+  <p>GCTSI does not collect spread data directly from broker APIs or exchange feeds. Instead, all spread observations are sourced from <a href="https://thepricechart.com">ThePriceChart.com</a>, an independent market monitoring platform that records bid-ask prices across multiple trading venues in real time.</p>
+
+  <p>ThePriceChart.com monitors spreads continuously during active market hours (Sunday 22:00 UTC through Friday 22:00 UTC for forex instruments; 24/7 for crypto perpetuals). Spread readings are sampled at regular intervals and aggregated to produce representative typical-session and peak-session values.</p>
+
+  <p>For each quarterly report, GCTSI uses data from the full 13-week quarter. The data set includes:</p>
+
+  <ul>
+    <li><strong>Typical spread:</strong> The median spread observed during standard London/New York overlap trading hours (13:00–17:00 UTC), when liquidity is deepest for commodity instruments.</li>
+    <li><strong>Peak spread:</strong> The median spread observed during known low-liquidity windows (Asian session rollover, 21:00–23:00 UTC), representing a stress-case scenario.</li>
+    <li><strong>Range:</strong> The interquartile range (25th to 75th percentile) of all spread observations during the quarter.</li>
+  </ul>
+
+  <h2>Platform Selection Criteria</h2>
+
+  <p>Platforms included in the GCTSI index must meet all of the following criteria:</p>
+
+  <ol>
+    <li><strong>Commodity coverage:</strong> The platform must offer at least one of the three GCTSI instruments (XAUUSD, XAGUSD, USOIL) for active trading.</li>
+    <li><strong>Sufficient volume:</strong> The platform must demonstrate meaningful trading volume in commodity instruments, as evidenced by order book depth and publicly reported volume figures.</li>
+    <li><strong>Data availability:</strong> ThePriceChart.com must actively monitor the platform's spread data. If a platform is not tracked by the data source, it cannot be included.</li>
+    <li><strong>Operational stability:</strong> The platform must have been operational for at least 12 months without major service interruptions that would compromise data continuity.</li>
+  </ol>
+
+  <p>The current platform roster includes nine venues:</p>
+
+  <ul>
+    <li><strong>Regulated Forex Brokers:</strong> IG, Exness, FXCM</li>
+    <li><strong>Crypto Derivatives Exchanges:</strong> Bybit, OKX, Bitget, Flipster</li>
+    <li><strong>Multi-Asset Platforms:</strong> eToro, XM</li>
+  </ul>
+
+  <p>Platforms may be added or removed between quarters if they begin or cease meeting the selection criteria. Any changes to the platform roster are disclosed in the corresponding quarterly report.</p>
+
+  <h2>Index Calculation</h2>
+
+  <p>The GCTSI Spread Efficiency Score is calculated per platform, per instrument, per quarter. The formula is as follows:</p>
+
+  <p><strong>Spread Efficiency Score = (1 / Typical Spread) × 100</strong></p>
+
+  <p>A higher score indicates a tighter typical spread and therefore more efficient execution. This inversion is deliberate: it converts a cost metric (lower is better) into a performance metric (higher is better), making cross-platform comparisons more intuitive.</p>
+
+  <p>For the overall Platform Spread Efficiency Ranking, the composite score is calculated as the weighted average across all three instruments:</p>
+
+  <ul>
+    <li>XAUUSD: 50% weight (highest volume, most competitive market)</li>
+    <li>XAGUSD: 25% weight</li>
+    <li>USOIL: 25% weight</li>
+  </ul>
+
+  <p>This weighting reflects the relative trading volume and market significance of each instrument in the global commodity trading ecosystem.</p>
+
+  <h2>Structural Differences: CFDs vs. Perpetual Contracts</h2>
+
+  <p>A critical methodological consideration is the structural difference between traditional CFD instruments and crypto-native USDT-settled perpetual contracts. These are fundamentally different products, even when they reference the same underlying asset:</p>
+
+  <ul>
+    <li><strong>CFDs (IG, Exness, FXCM, eToro, XM):</strong> Priced against the USD spot rate. Spread is the primary execution cost on standard accounts. Positions have no funding rate; overnight financing is charged via swap rates.</li>
+    <li><strong>USDT-settled Perpetuals (Bybit, OKX, Bitget, Flipster):</strong> Priced against USDT. Spread exists alongside maker/taker trading fees (typically 0.02%–0.06%). Positions incur periodic funding rate payments (typically every 8 hours).</li>
+  </ul>
+
+  <p>GCTSI reports spreads for both instrument types but presents them in separate categories where necessary. The Platform Spread Efficiency Ranking compares spread width only — it does not account for funding rates, swap charges, or commission structures, which are outside the scope of this index.</p>
+
+  <h2>Update Frequency</h2>
+
+  <p>GCTSI publishes quarterly reports aligned with the calendar year:</p>
+
+  <ul>
+    <li>Q1 Report: Published in the first two weeks of April (covering January–March)</li>
+    <li>Q2 Report: Published in the first two weeks of July (covering April–June)</li>
+    <li>Q3 Report: Published in the first two weeks of October (covering July–September)</li>
+    <li>Q4 Report: Published in the first two weeks of January (covering October–December)</li>
+  </ul>
+
+  <p>Between quarterly publications, no interim updates or revisions are issued unless a significant data correction is required, in which case an erratum will be published alongside the original report.</p>
+
+  <h2>Limitations and Disclaimers</h2>
+
+  <p>The GCTSI index is subject to the following limitations, which users should consider when interpreting reports:</p>
+
+  <ol>
+    <li><strong>Data source dependency:</strong> GCTSI relies entirely on ThePriceChart.com for raw spread data. Any limitations, outages, or measurement artifacts in the data source are inherited by GCTSI reports.</li>
+    <li><strong>Snapshot methodology:</strong> Spread observations are sampled at intervals, not continuously recorded tick-by-tick. Very short-lived spread spikes or collapses may not be captured.</li>
+    <li><strong>Account type variation:</strong> Spreads can vary by account type within the same platform (e.g., standard vs. ECN vs. VIP accounts). Where known, GCTSI reports the spread for the most commonly used account tier.</li>
+    <li><strong>Execution quality:</strong> GCTSI measures quoted spreads, not executed spreads. Slippage, requotes, and partial fills are not captured by the index.</li>
+    <li><strong>Total cost exclusion:</strong> The index measures spread width only. Commissions, swap rates, funding fees, deposit/withdrawal fees, and other costs are excluded.</li>
+    <li><strong>No trading advice:</strong> GCTSI reports are for informational and research purposes only. They do not constitute financial advice, broker recommendations, or trading signals.</li>
+  </ol>
+
+  <h2>Data Source: ThePriceChart.com</h2>
+
+  <p><a href="https://thepricechart.com">ThePriceChart.com</a> is an independent market monitoring platform that tracks real-time bid-ask spreads, funding rates, and price discrepancies across brokers and exchanges. It was created to provide transparent, cross-platform comparison data for commodity and cryptocurrency instruments.</p>
+
+  <p>ThePriceChart.com operates independently of GCTSI. The two entities have no commercial relationship; GCTSI uses ThePriceChart.com as a data source in the same way that academic researchers cite publicly available data sets. GCTSI does not have preferential access to ThePriceChart.com data, and the data used in GCTSI reports is consistent with what any user of ThePriceChart.com can access.</p>
+
+  <p>For questions about the data collection methodology of ThePriceChart.com itself, visit <a href="https://thepricechart.com">thepricechart.com</a>.</p>
+</BaseLayout>

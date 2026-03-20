@@ -1,0 +1,227 @@
+/* GCTSI Design System */
+
+:root {
+  --bg: #FAFAF8;
+  --text-primary: #1A1A2E;
+  --text-secondary: #4A4A6A;
+  --accent: #C9A84C;
+  --border: #E5E4E0;
+  --link: #1B4F72;
+  --max-width: 760px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5em;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 2.5em;
+  margin-bottom: 0.75em;
+  padding-bottom: 0.3em;
+  border-bottom: 1px solid var(--border);
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-top: 2em;
+  margin-bottom: 0.5em;
+}
+
+p {
+  margin-bottom: 1.2em;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+/* Layout */
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 1.25rem 1.5rem;
+}
+
+.site-header-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.site-title {
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  font-weight: normal;
+  color: var(--text-primary);
+  text-decoration: none;
+  letter-spacing: 0.04em;
+}
+
+.site-title:hover {
+  color: var(--accent);
+}
+
+nav a {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  margin-left: 1.5rem;
+}
+
+nav a:hover {
+  color: var(--link);
+}
+
+.content {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 2rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.site-footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-align: center;
+  line-height: 1.8;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 2em;
+}
+
+/* CTA link */
+.cta {
+  display: inline-block;
+  margin-top: 0.5em;
+  font-weight: 500;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5em 0;
+  font-variant-numeric: tabular-nums;
+}
+
+caption {
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  text-align: left;
+  margin-bottom: 0.75em;
+  color: var(--text-secondary);
+}
+
+th {
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  padding: 0.6em 0.75em;
+  border-bottom: 2px solid var(--border);
+}
+
+td {
+  padding: 0.6em 0.75em;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* Ordered / Unordered lists */
+ol, ul {
+  margin-bottom: 1.2em;
+  padding-left: 1.5em;
+}
+
+li {
+  margin-bottom: 0.4em;
+}
+
+/* Section divider */
+.section-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 3rem 0;
+}
+
+/* Accent bar */
+.accent-bar {
+  width: 40px;
+  height: 3px;
+  background: var(--accent);
+  margin-bottom: 1.5rem;
+}
+
+/* Report card on listing page */
+.report-entry {
+  padding: 1.5em 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.report-entry:last-child {
+  border-bottom: none;
+}
+
+.report-date {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* 404 */
+.four-oh-four {
+  text-align: center;
+  padding: 6rem 1.5rem;
+}
