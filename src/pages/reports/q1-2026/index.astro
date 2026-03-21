@@ -66,7 +66,7 @@ const schema = [
 
   <h2>1. Executive Summary</h2>
 
-  <p>In Q1 2026, GCTSI analyzed bid-ask spreads for three core commodity instruments — gold (XAUUSD), silver (XAGUSD), and WTI crude oil (USOIL) — across nine trading platforms spanning regulated forex brokers, ECN providers, and cryptocurrency derivatives exchanges. This inaugural report establishes baseline spread measurements for each platform and introduces the GCTSI Platform Spread Efficiency Ranking, a standardized framework for comparing execution costs across structurally different trading venues.</p>
+  <p>In Q1 2026, GCTSI analyzed bid-ask spreads for three core commodity instruments — gold (XAUUSD), silver (XAGUSD), and WTI crude oil (USOIL) — across nine trading platforms spanning regulated forex brokers, ECN providers, and cryptocurrency derivatives exchanges. This inaugural report establishes baseline spread measurements for each platform and introduces the GCTSI Platform Spread Efficiency Ranking, a standardized framework for comparing execution costs across structurally different trading venues. For details on how scores are calculated, see our <a href="/methodology/">spread measurement methodology</a>.</p>
 
   <p>The quarter was characterized by elevated gold volatility, with XAUUSD spot prices advancing past the $2,100 level in February before consolidating. Despite this volatility, bid-ask spreads on ECN-model brokers remained remarkably tight, with Exness recording typical XAUUSD spreads of just 0.2–0.4 points (equivalent to $0.20–$0.40 per troy ounce). Regulated broker IG maintained a consistently tight 0.3-point spread, reinforcing its position as a benchmark for institutional-grade gold execution.</p>
 
@@ -94,7 +94,9 @@ const schema = [
 
   <h2>3. Gold (XAUUSD) Spread Analysis</h2>
 
-  <p>Gold remains the highest-volume commodity instrument across all platforms in this report. XAUUSD spreads are the primary benchmark for the GCTSI index, carrying a 50% weight in the composite Platform Spread Efficiency Ranking.</p>
+  <h3>Typical Session Spreads</h3>
+
+  <p>Gold remains the highest-volume commodity instrument across all platforms in this report. XAUUSD spreads are the primary benchmark for the GCTSI index, carrying a 50% weight in the composite <a href="/methodology/">Platform Spread Efficiency Ranking</a>.</p>
 
   <p>In Q1 2026, the gold market experienced elevated directional volatility, with spot prices testing multi-month highs above $2,100 in February amid renewed safe-haven demand. Despite this environment, spreads on most platforms remained within their typical ranges during London/New York overlap hours, suggesting that liquidity depth was sufficient to absorb the increased trading activity.</p>
 
@@ -122,15 +124,21 @@ const schema = [
     </tbody>
   </table>
 
+  <h3>Peak-Hour Spread Widening</h3>
+
   <p>The data reveals a clear segmentation: ECN and regulated brokers (Exness, IG) occupy the tightest tier at approximately 0.3 points, while crypto exchanges cluster in the 0.4–0.55 range. Newer crypto exchanges (Binance, CoinEx) fall in the mid-range, competitive with established brokers.</p>
 
   <p>IG's XAUUSD spread is notable for its consistency — the platform maintained a fixed 0.3-point spread throughout virtually all observed sessions, with minimal widening even during off-peak hours. This suggests a market-making model with strong internal liquidity pools. By contrast, Exness ECN accounts demonstrated the lowest typical spread (0.2 points in optimal conditions) but with greater variability, consistent with an agency-model broker passing through raw interbank spreads.</p>
+
+  <h3>Cross-Platform Comparison</h3>
 
   <p>Among crypto exchanges, Bybit offered the tightest gold spreads at 0.3–0.5 points, reflecting its position as one of the highest-volume crypto derivatives venues for commodity perpetuals. OKX and Flipster were competitive at 0.3–0.6 points, while Bitget showed the widest typical spread at 0.4–0.7 points, potentially reflecting lower gold-specific liquidity on the platform relative to its cryptocurrency-focused order books.</p>
 
   <hr class="section-divider" />
 
   <h2>4. Silver (XAGUSD) Spread Analysis</h2>
+
+  <h3>Silver Spread Variance</h3>
 
   <p>Silver is the most spread-sensitive commodity in the GCTSI index. XAGUSD has approximately one-tenth the daily trading volume of XAUUSD in the CFD/perpetuals market, which translates directly into wider relative spreads and greater cross-platform variance.</p>
 
@@ -160,6 +168,8 @@ const schema = [
     </tbody>
   </table>
 
+  <h3>Platform-by-Platform Breakdown</h3>
+
   <p>The standout observation is the 4x spread differential between the tightest platforms (Exness, IG at 0.02 points) and the widest (Bitget at 0.08 points). In percentage terms relative to the spot price, a 0.02-point spread on silver at $24.50 represents approximately 0.08% of the asset price, while a 0.08-point spread represents 0.33% — a meaningful difference for active traders.</p>
 
   <p>Crypto exchanges showed significantly wider silver spreads than their gold spreads would suggest. This is consistent with the relatively low demand for silver perpetual contracts on crypto platforms, where the majority of trading volume is concentrated in Bitcoin, Ethereum, and gold pairs. Silver simply does not attract the same market-maker attention on crypto venues, resulting in thinner order books and wider quoted spreads.</p>
@@ -169,6 +179,8 @@ const schema = [
   <hr class="section-divider" />
 
   <h2>5. Crude Oil (USOIL) Spread Analysis</h2>
+
+  <h3>USOIL Spread Uniformity</h3>
 
   <p>WTI crude oil is the most spread-uniform commodity in the GCTSI index. Across all nine platforms, USOIL typical spreads fell within a narrow 0.03–0.05 point band — a far tighter distribution than either gold or silver. This uniformity likely reflects the exceptional depth of the underlying WTI futures market and the efficient price discovery process that cascades through to all derivative platforms.</p>
 
@@ -198,6 +210,8 @@ const schema = [
     </tbody>
   </table>
 
+  <h3>Key Observations</h3>
+
   <p>The crude oil data demonstrates that where underlying market liquidity is sufficiently deep, the structural differences between CFD and perpetual contract platforms matter less. The 0.02-point gap between the tightest and widest platforms is marginal in both absolute and percentage terms ($0.02 per barrel, or approximately 0.03% of spot price at $72).</p>
 
   <p>This finding has practical implications: for traders whose primary interest is crude oil, platform selection based on spread alone is less critical than for gold or silver traders. Other factors — including commission structure, funding rates, leverage availability, and regulatory jurisdiction — may be more relevant selection criteria for oil-focused traders.</p>
@@ -207,6 +221,8 @@ const schema = [
   <hr class="section-divider" />
 
   <h2>6. Platform Rankings by Spread Efficiency</h2>
+
+  <h3>Crypto Exchange Rankings</h3>
 
   <p>The GCTSI Platform Spread Efficiency Ranking aggregates spread performance across all three instruments using a weighted composite score. The ranking reflects spread width only and does not account for commissions, funding rates, regulatory status, or other factors that may influence a trader's platform selection.</p>
 
@@ -224,19 +240,25 @@ const schema = [
     <li><strong>Bitget</strong> — Composite Score: 1,131. The widest spreads in the index, particularly on silver. Lower commodity-specific liquidity compared to the platform's cryptocurrency-focused trading volumes.</li>
   </ol>
 
+  <h3>Regulated Broker Rankings</h3>
+
   <p>It is important to emphasize that this ranking measures quoted spread width only. A platform ranked lower on spread efficiency may still offer a lower total cost of execution when commissions, funding rates, and other charges are considered. Additionally, factors such as regulatory protection, deposit insurance, and platform reliability are not captured by this index.</p>
 
   <hr class="section-divider" />
 
   <h2>7. Structural Observations: CFDs vs. Perpetual Contracts</h2>
 
+  <h3>CFD vs Perpetual Spread Structure</h3>
+
   <p>A recurring theme throughout this report is the structural spread premium carried by crypto-native perpetual contracts relative to traditional CFDs. This premium is not a reflection of platform quality or intentional markup — it is an inherent characteristic of the product structure.</p>
 
   <p>Traditional commodity CFDs benefit from decades of established market-making infrastructure. Major liquidity providers (banks, proprietary trading firms, prime brokers) maintain continuous two-way quotes in gold, silver, and oil CFDs, creating deep bid-ask books with tight spreads. This infrastructure does not yet exist at the same scale for crypto-settled commodity perpetuals.</p>
 
+  <h3>Liquidity Implications</h3>
+
   <p>USDT-settled perpetuals introduce additional sources of spread pressure: basis risk between USDT and USD creates a variable component in the spread that does not exist for USD-denominated CFDs; fragmented order books across spot, perpetual, and quarterly futures markets dilute liquidity; and the relative novelty of commodity perpetual contracts on crypto exchanges means that specialized market makers are still building out their coverage.</p>
 
-  <p>GCTSI expects this gap to narrow over time as crypto-native commodity trading matures and attracts more institutional market-making activity. Future quarterly reports will track this convergence.</p>
+  <p>GCTSI expects this gap to narrow over time as crypto-native commodity trading matures and attracts more institutional market-making activity. Future quarterly reports will track this convergence — see <a href="/reports/">all quarterly reports</a> as they are published.</p>
 
   <hr class="section-divider" />
 
@@ -265,7 +287,7 @@ const schema = [
   <hr class="section-divider" />
 
   <p><em>Citation: GCTSI Research Group. "Q1 2026 Global TradFi Spread Report." gctsi.org, March 2026.</em></p>
-  <p><em>Research Lead: Zhan He, PhD Candidate, Business Administration, Universiti Kebangsaan Malaysia (UKM). <a href="/about/">About the GCTSI Research Group</a>.</em></p>
+  <p><em>Research Lead: Zhan He, PhD Candidate, Business Administration, Universiti Kebangsaan Malaysia (UKM). Learn more <a href="/about/">about the GCTSI Research Group</a>.</em></p>
 
   <p>View all published reports in the <a href="/reports/">GCTSI Reports Archive</a>.</p>
 </BaseLayout>
