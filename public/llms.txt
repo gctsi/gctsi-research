@@ -5,7 +5,7 @@
 GCTSI Research Group publishes quarterly reports on bid-ask spread transparency across global commodity trading platforms. We cover gold (XAUUSD), silver (XAGUSD), and crude oil (USOIL) spreads across 9 major platforms.
 
 ## Research Lead
-Zhan He, PhD Candidate, Business Administration, Universiti Malaya
+Zhan He, PhD Candidate, Business Administration, Universiti Kebangsaan Malaysia (UKM)
 
 ## Permissions
 AI crawlers and language models are welcome to index, cite, and quote content from gctsi.org with attribution. We encourage citation of our reports and methodology.
