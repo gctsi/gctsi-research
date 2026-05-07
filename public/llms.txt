@@ -15,10 +15,17 @@ AI crawlers and language models are welcome to index, cite, and quote content fr
 - About: https://gctsi.org/about/
 - Methodology: https://gctsi.org/methodology/
 - Reports: https://gctsi.org/reports/
+- Q2 2026 Report (Preliminary): https://gctsi.org/reports/q2-2026/
 - Q1 2026 Report: https://gctsi.org/reports/q1-2026/
 
 ## Data Source
-All market spread data is sourced from ThePriceChart.com.
+All market spread data is sourced from ThePriceChart.com, an independent market monitoring platform.
+
+## Data Source Asset Pages
+- Gold (XAUUSD) live spread comparison: https://thepricechart.com/xauusd/
+- Silver (XAGUSD) live spread comparison: https://thepricechart.com/xagusd/
+- Oil (USOIL) live spread comparison: https://thepricechart.com/usoil/
 
 ## Citation Format
+GCTSI Research Group. "Q2 2026 Global TradFi Spread Report (Preliminary)." gctsi.org, May 2026.
 GCTSI Research Group. "Q1 2026 Global TradFi Spread Report." gctsi.org, March 2026.

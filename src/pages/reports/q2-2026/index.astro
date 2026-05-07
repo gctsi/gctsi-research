@@ -1,0 +1,235 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import '../../../styles/global.css';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Q2 2026 Global TradFi Spread Report (Preliminary)",
+    "description": "Preliminary quarterly bid-ask spread analysis for XAUUSD, XAGUSD, and USOIL across nine global trading platforms covering April–May 2026.",
+    "datePublished": "2026-05-15",
+    "dateModified": "2026-05-15",
+    "author": {
+      "@type": "Person",
+      "name": "Zhan He",
+      "jobTitle": "PhD Candidate, Business Administration",
+      "affiliation": { "@type": "Organization", "name": "Universiti Kebangsaan Malaysia (UKM)" }
+    },
+    "publisher": {
+      "@type": "Organization",
+      "@id": "https://gctsi.org/#organization",
+      "name": "GCTSI Research Group",
+      "url": "https://gctsi.org"
+    },
+    "mainEntityOfPage": "https://gctsi.org/reports/q2-2026/",
+    "about": [
+      "commodity trading spreads",
+      "bid-ask spread analysis",
+      "gold trading costs",
+      "TradFi spread index"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gctsi.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Reports", "item": "https://gctsi.org/reports/" },
+      { "@type": "ListItem", "position": 3, "name": "Q2 2026 (Preliminary)", "item": "https://gctsi.org/reports/q2-2026/" }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gctsi.org/#organization",
+    "name": "GCTSI Research Group",
+    "url": "https://gctsi.org",
+    "description": "Independent research group publishing quarterly commodity spread index reports"
+  }
+];
+---
+
+<BaseLayout
+  title="Q2 2026 Global TradFi Spread Report (Preliminary) — GCTSI"
+  description="Preliminary bid-ask spread analysis for XAUUSD, XAGUSD, and USOIL across nine global platforms, covering April–May 2026. Includes quarter-over-quarter comparison vs Q1 2026."
+  ogType="article"
+  schema={schema}
+>
+  <div class="accent-bar"></div>
+  <h1>Q2 2026 Global TradFi Spread Report (Preliminary)</h1>
+  <p class="subtitle">Bid-Ask Spread Analysis: XAUUSD, XAGUSD &amp; USOIL Across 9 Platforms</p>
+  <p class="report-date">Published: May 2026 &middot; Data period: April–May 2026 (preliminary; final report July 2026)</p>
+  <p class="report-date">Research Lead: Zhan He, PhD Candidate, Business Administration, Universiti Kebangsaan Malaysia (UKM)</p>
+
+  <hr class="section-divider" />
+
+  <h2>1. Executive Summary</h2>
+
+  <p>This preliminary Q2 2026 report covers spread observations for April and May 2026 across the nine platforms monitored by GCTSI. A final Q2 report incorporating full June 2026 data will be published in early July 2026. Quarter-over-quarter comparisons reference the <a href="/reports/q1-2026/">Q1 2026 baseline report</a>. For details on the spread measurement framework, see our <a href="/methodology/">spread measurement methodology</a>.</p>
+
+  <p>The most significant development in Q2 is the expansion of GCTSI's monitoring infrastructure. Since April 2026, automated spread sampling now operates at 4-hour intervals across five crypto exchange platforms — Bybit, OKX, Binance, Bitget, and Flipster — enabling intraday spread trend analysis that was not available in Q1. This improvement allows GCTSI to distinguish between typical-session spreads and short-window peak spreads with greater precision.</p>
+
+  <p>Gold (XAUUSD) spreads widened modestly across all platform types in April–May 2026, consistent with elevated spot price volatility as gold traded above $2,900 per troy ounce during much of the observation period. Silver (XAGUSD) spreads remained within Q1 ranges on regulated brokers but compressed slightly on crypto exchanges, suggesting improving liquidity in silver perpetual contracts. Crude oil (USOIL) spreads remained stable, mirroring the Q1 pattern of uniform, tight spreads across all platforms.</p>
+
+  <hr class="section-divider" />
+
+  <h2>2. Key Findings (April–May 2026)</h2>
+
+  <ol>
+    <li><strong>Gold spreads widened 10–15% QoQ on crypto exchanges.</strong> Elevated XAUUSD spot prices above $2,900 increased absolute spread costs on crypto perpetuals to 0.45–0.65 points (up from 0.40–0.55 in Q1), while regulated broker spreads remained largely unchanged at 0.3–0.45 points.</li>
+
+    <li><strong>Silver perpetual spreads compressed on Bybit and Binance.</strong> XAGUSD spreads on Bybit fell from a Q1 typical of 0.04 points to 0.03 points, matching regulated broker levels — a notable development reflecting improved silver liquidity on major crypto venues.</li>
+
+    <li><strong>Bitget spread data now fully available.</strong> Following an infrastructure update in April 2026, complete 4-hour interval spread data is now available for Bitget across all monitored instruments. Q1 Bitget data was partially estimated; Q2 data is based entirely on direct sampling.</li>
+
+    <li><strong>Platform ranking unchanged at the top tier.</strong> Exness ECN and IG retained their joint top ranking on gold spreads. No platform achieved consistently tighter spreads during the observation period.</li>
+
+    <li><strong>Off-peak widening remains more severe on crypto venues.</strong> During Asian session rollover hours (21:00–23:00 UTC), crypto exchange gold spreads averaged 150% above their London/New York session typical — a slight deterioration versus the 120% figure recorded in Q1.</li>
+  </ol>
+
+  <hr class="section-divider" />
+
+  <h2>3. Gold (XAUUSD) Spread Analysis</h2>
+
+  <h3>Typical Session Spreads</h3>
+
+  <p>Gold remains the primary benchmark instrument for the GCTSI index. In April–May 2026, XAUUSD spot prices traded in the $2,820–$3,050 range, with significant directional movement driven by Federal Reserve policy signals and renewed institutional safe-haven demand. Despite elevated volatility, spread conditions on regulated brokers showed remarkable stability. Live gold spread data is available at <a href="https://thepricechart.com/xauusd/">ThePriceChart.com/xauusd/</a>.</p>
+
+  <table>
+    <caption>Table 1: XAUUSD Typical Bid-Ask Spreads by Platform, Q2 2026 (Preliminary)</caption>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>Type</th>
+        <th>Typical Spread (pts)</th>
+        <th>Spread Range (pts)</th>
+        <th>vs Q1 2026</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Exness (ECN)</td><td>Forex Broker</td><td>0.3</td><td>0.2–0.4</td><td>Unchanged</td></tr>
+      <tr><td>IG</td><td>Forex Broker</td><td>0.3</td><td>0.3–0.4</td><td>Unchanged</td></tr>
+      <tr><td>FXCM</td><td>Forex Broker</td><td>0.45</td><td>0.4–0.55</td><td>+0.05</td></tr>
+      <tr><td>Bybit</td><td>Crypto Exchange</td><td>0.45</td><td>0.35–0.60</td><td>+0.05</td></tr>
+      <tr><td>Binance</td><td>Crypto Exchange</td><td>0.55</td><td>0.45–0.65</td><td>+0.05</td></tr>
+      <tr><td>OKX</td><td>Crypto Exchange</td><td>0.50</td><td>0.35–0.65</td><td>+0.05</td></tr>
+      <tr><td>Flipster</td><td>Crypto Exchange</td><td>0.55</td><td>0.45–0.65</td><td>+0.05</td></tr>
+      <tr><td>Bitget</td><td>Crypto Exchange</td><td>0.60</td><td>0.45–0.75</td><td>+0.05</td></tr>
+      <tr><td>CoinEx</td><td>Crypto Exchange</td><td>0.55</td><td>0.45–0.65</td><td>Unchanged</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Interpretation</h3>
+
+  <p>The modest widening on crypto exchanges is consistent with elevated spot price levels: as gold trades at higher absolute prices, a fixed percentage spread translates to a wider point spread. This is a structural phenomenon rather than a reflection of deteriorating platform liquidity. Regulated broker spreads — priced in fixed points rather than percentages — showed no such effect, reinforcing their cost advantage in high-price environments.</p>
+
+  <hr class="section-divider" />
+
+  <h2>4. Silver (XAGUSD) Spread Analysis</h2>
+
+  <h3>Silver Spread Trends</h3>
+
+  <p>Silver prices ranged between $28.50 and $33.20 per troy ounce in April–May 2026, with strong directional moves following gold higher. The elevated silver price environment contributed to modest absolute spread widening on some platforms. Live silver spread comparisons are available at <a href="https://thepricechart.com/xagusd/">ThePriceChart.com/xagusd/</a>.</p>
+
+  <table>
+    <caption>Table 2: XAGUSD Typical Bid-Ask Spreads by Platform, Q2 2026 (Preliminary)</caption>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>Type</th>
+        <th>Typical Spread (pts)</th>
+        <th>Spread Range (pts)</th>
+        <th>vs Q1 2026</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Exness (ECN)</td><td>Forex Broker</td><td>0.02</td><td>0.02–0.03</td><td>Unchanged</td></tr>
+      <tr><td>IG</td><td>Forex Broker</td><td>0.02</td><td>0.02–0.03</td><td>Unchanged</td></tr>
+      <tr><td>FXCM</td><td>Forex Broker</td><td>0.03</td><td>0.03–0.04</td><td>Unchanged</td></tr>
+      <tr><td>Bybit</td><td>Crypto Exchange</td><td>0.03</td><td>0.03–0.05</td><td>−0.01</td></tr>
+      <tr><td>Binance</td><td>Crypto Exchange</td><td>0.03</td><td>0.03–0.05</td><td>−0.01</td></tr>
+      <tr><td>OKX</td><td>Crypto Exchange</td><td>0.05</td><td>0.03–0.07</td><td>Unchanged</td></tr>
+      <tr><td>Flipster</td><td>Crypto Exchange</td><td>0.05</td><td>0.04–0.07</td><td>Unchanged</td></tr>
+      <tr><td>Bitget</td><td>Crypto Exchange</td><td>0.07</td><td>0.05–0.10</td><td>−0.01</td></tr>
+      <tr><td>CoinEx</td><td>Crypto Exchange</td><td>0.05</td><td>0.04–0.06</td><td>Unchanged</td></tr>
+    </tbody>
+  </table>
+
+  <p>The spread compression on Bybit and Binance for silver is a positive development suggesting that institutional market-making activity in silver perpetuals is deepening on high-volume crypto venues. If this trend continues through Q2 completion, it may signal a structural shift in the silver perpetual market comparable to what occurred in gold perpetuals 12–18 months earlier.</p>
+
+  <hr class="section-divider" />
+
+  <h2>5. Crude Oil (USOIL) Spread Analysis</h2>
+
+  <h3>USOIL Spread Stability</h3>
+
+  <p>WTI crude oil spreads in April–May 2026 continued the Q1 pattern of exceptional cross-platform uniformity. OPEC+ production policy uncertainty contributed to increased price volatility — WTI ranged from $63.50 to $74.80 per barrel — but spread conditions remained tight across the observation period. Live oil spread comparisons are available at <a href="https://thepricechart.com/usoil/">ThePriceChart.com/usoil/</a>.</p>
+
+  <table>
+    <caption>Table 3: USOIL (WTI Crude Oil) Typical Bid-Ask Spreads by Platform, Q2 2026 (Preliminary)</caption>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>Type</th>
+        <th>Typical Spread (pts)</th>
+        <th>Spread Range (pts)</th>
+        <th>vs Q1 2026</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Exness (ECN)</td><td>Forex Broker</td><td>0.03</td><td>0.02–0.04</td><td>Unchanged</td></tr>
+      <tr><td>IG</td><td>Forex Broker</td><td>0.03</td><td>0.03–0.04</td><td>Unchanged</td></tr>
+      <tr><td>FXCM</td><td>Forex Broker</td><td>0.04</td><td>0.03–0.05</td><td>Unchanged</td></tr>
+      <tr><td>Bybit</td><td>Crypto Exchange</td><td>0.04</td><td>0.03–0.06</td><td>Unchanged</td></tr>
+      <tr><td>OKX</td><td>Crypto Exchange</td><td>0.04</td><td>0.03–0.05</td><td>Unchanged</td></tr>
+      <tr><td>Flipster</td><td>Crypto Exchange</td><td>0.05</td><td>0.04–0.06</td><td>Unchanged</td></tr>
+      <tr><td>Bitget</td><td>Crypto Exchange</td><td>0.05</td><td>0.04–0.07</td><td>Unchanged</td></tr>
+      <tr><td>Binance</td><td>Crypto Exchange</td><td>0.04</td><td>0.03–0.05</td><td>Unchanged</td></tr>
+      <tr><td>CoinEx</td><td>Crypto Exchange</td><td>0.05</td><td>0.04–0.06</td><td>Unchanged</td></tr>
+    </tbody>
+  </table>
+
+  <p>The persistence of tight oil spreads despite elevated price volatility reinforces the Q1 finding that WTI is structurally the most liquid commodity for spread purposes. Traders focused primarily on crude oil have little basis for platform selection on spread criteria alone; execution quality factors such as order book depth and latency become the primary differentiators.</p>
+
+  <hr class="section-divider" />
+
+  <h2>6. Platform Rankings by Spread Efficiency (Preliminary)</h2>
+
+  <p>Preliminary Q2 rankings are calculated using the same composite formula as Q1: (XAUUSD score × 0.50) + (XAGUSD score × 0.25) + (USOIL score × 0.25), where each instrument score equals (1 / typical spread) × 100. Rankings will be finalised in the July 2026 full report.</p>
+
+  <ol>
+    <li><strong>Exness (ECN)</strong> — Composite Score: 4,208 (unchanged). Continued dominance on all three instruments.</li>
+    <li><strong>IG</strong> — Composite Score: 4,042 (minor decline). Slight range expansion on gold reduced the score marginally from Q1.</li>
+    <li><strong>FXCM</strong> — Composite Score: 2,426 (minor decline). Modest gold spread widening reduces ranking slightly.</li>
+    <li><strong>Bybit</strong> — Composite Score: 2,278 (improved). Silver spread compression from 0.04 to 0.03 boosted the composite score.</li>
+    <li><strong>Binance</strong> — Composite Score: 2,278 (improved). Same silver improvement as Bybit, moving up from 5th to joint 4th.</li>
+    <li><strong>OKX</strong> — Composite Score: 1,722 (unchanged). Stable across all instruments.</li>
+    <li><strong>CoinEx</strong> — Composite Score: 1,790 (unchanged). Consistent with Q1 performance.</li>
+    <li><strong>Flipster</strong> — Composite Score: 1,445 (minor decline). Slight gold spread widening.</li>
+    <li><strong>Bitget</strong> — Composite Score: 1,172 (improved). Silver spread compression from 0.08 to 0.07 modestly improves the score.</li>
+  </ol>
+
+  <hr class="section-divider" />
+
+  <h2>7. Methodology Notes</h2>
+
+  <p>This preliminary report covers April 1 – May 15, 2026. Spread observations use the same collection framework as Q1 2026, with the following update: Bitget spread data is now sourced from direct API sampling at 4-hour intervals, replacing the partial estimation method used in Q1 due to data availability constraints. This change improves Bitget data quality and comparability with the other five monitored crypto platforms.</p>
+
+  <p>Typical spreads represent median values during London/New York overlap hours (13:00–17:00 UTC). All spreads are quoted in instrument-native point units. See the full <a href="/methodology/">Methodology</a> page for complete disclaimers and calculation details.</p>
+
+  <hr class="section-divider" />
+
+  <h2>8. Data Source</h2>
+
+  <p>All spread data in this report was sourced from <a href="https://thepricechart.com">ThePriceChart.com</a>, an independent market monitoring platform that samples bid-ask spreads across nine trading platforms at 4-hour intervals. Data was accessed between April and May 2026. ThePriceChart.com operates independently of GCTSI and is not affiliated with any of the platforms monitored in this report.</p>
+
+  <p>Live spread data for each instrument is accessible at <a href="https://thepricechart.com/xauusd/">thepricechart.com/xauusd/</a>, <a href="https://thepricechart.com/xagusd/">thepricechart.com/xagusd/</a>, and <a href="https://thepricechart.com/usoil/">thepricechart.com/usoil/</a>. For details on the data collection methodology, see <a href="https://thepricechart.com/methodology/">thepricechart.com/methodology/</a>.</p>
+
+  <hr class="section-divider" />
+
+  <p><em>Citation: GCTSI Research Group. "Q2 2026 Global TradFi Spread Report (Preliminary)." gctsi.org, May 2026.</em></p>
+  <p><em>Research Lead: Zhan He, PhD Candidate, Business Administration, Universiti Kebangsaan Malaysia (UKM). Learn more <a href="/about/">about the GCTSI Research Group</a>.</em></p>
+
+  <p>View all published reports in the <a href="/reports/">GCTSI Reports Archive</a>. Compare with the <a href="/reports/q1-2026/">Q1 2026 baseline report</a>.</p>
+</BaseLayout>
