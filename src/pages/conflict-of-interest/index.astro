@@ -24,7 +24,7 @@ const schema = [
     "publishingPrinciples": organization.publishingPrinciples,
     "ethicsPolicy": organization.ethicsPolicy,
     "correctionsPolicy": organization.correctionsPolicy,
-    "logo": organization.logo
+    ...(organization.logo ? { logo: organization.logo } : {})
   },
   {
     "@context": "https://schema.org",
