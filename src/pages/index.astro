@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import '../styles/global.css';
+import { organization, researcher, researcherSameAs } from '../data/researcher';
 
 const schema = [
   {
@@ -9,20 +10,27 @@ const schema = [
     "name": "GCTSI — Global Commodity TradFi Spread Index",
     "url": "https://gctsi.org",
     "description": "Independent quarterly research on bid-ask spread transparency across gold, silver, and crude oil trading platforms worldwide.",
-    "publisher": { "@id": "https://gctsi.org/#organization" }
+    "publisher": { "@id": organization.id }
   },
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://gctsi.org/#organization",
-    "name": "GCTSI Research Group",
-    "url": "https://gctsi.org",
-    "description": "Independent research group publishing quarterly commodity spread index reports",
+    "@type": organization.type,
+    "@id": organization.id,
+    "name": organization.name,
+    "url": organization.url,
+    "description": organization.description,
+    "email": organization.email,
+    "publishingPrinciples": organization.publishingPrinciples,
+    "ethicsPolicy": organization.ethicsPolicy,
+    "correctionsPolicy": organization.correctionsPolicy,
+    "logo": organization.logo,
     "founder": {
       "@type": "Person",
-      "name": "Zhan He",
-      "jobTitle": "PhD Candidate, Business Administration",
-      "affiliation": { "@type": "Organization", "name": "Universiti Kebangsaan Malaysia (UKM)" }
+      "name": researcher.name,
+      "jobTitle": researcher.jobTitle,
+      "url": "https://gctsi.org/about/",
+      "affiliation": { "@type": "Organization", "name": researcher.affiliation },
+      "sameAs": researcherSameAs
     }
   },
   {

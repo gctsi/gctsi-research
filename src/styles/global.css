@@ -225,3 +225,39 @@ li {
   text-align: center;
   padding: 6rem 1.5rem;
 }
+
+/* Citation box for reports */
+.cite-box {
+  background: #F2F1ED;
+  border-left: 3px solid var(--accent);
+  padding: 1.25rem 1.5rem;
+  margin: 1.5em 0 2em;
+  border-radius: 2px;
+}
+
+.cite-label {
+  font-family: Georgia, serif;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary);
+  margin-bottom: 0.6em;
+}
+
+.cite-text {
+  font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  margin-bottom: 0;
+  word-break: break-word;
+  user-select: all;
+}
+
+/* Trust meta pages (peer review, COI) */
+.trust-meta {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin-top: 2rem;
+}

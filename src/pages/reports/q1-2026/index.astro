@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import '../../../styles/global.css';
+import { organization, researcher, researcherSameAs } from '../../../data/researcher';
 
 const schema = [
   {
@@ -12,15 +13,17 @@ const schema = [
     "dateModified": "2026-03-20",
     "author": {
       "@type": "Person",
-      "name": "Zhan He",
-      "jobTitle": "PhD Candidate, Business Administration",
-      "affiliation": { "@type": "Organization", "name": "Universiti Kebangsaan Malaysia (UKM)" }
+      "name": researcher.name,
+      "jobTitle": researcher.jobTitle,
+      "url": "https://gctsi.org/about/",
+      "affiliation": { "@type": "Organization", "name": researcher.affiliation },
+      "sameAs": researcherSameAs
     },
     "publisher": {
-      "@type": "Organization",
-      "@id": "https://gctsi.org/#organization",
-      "name": "GCTSI Research Group",
-      "url": "https://gctsi.org"
+      "@type": organization.type,
+      "@id": organization.id,
+      "name": organization.name,
+      "url": organization.url
     },
     "mainEntityOfPage": "https://gctsi.org/reports/q1-2026/",
     "about": [
@@ -28,7 +31,49 @@ const schema = [
       "bid-ask spread analysis",
       "gold trading costs",
       "TradFi spread index"
+    ],
+    "isBasedOn": {
+      "@type": "Dataset",
+      "name": "ThePriceChart.com Live Spread Data",
+      "url": "https://thepricechart.com/methodology/",
+      "provider": { "@type": "Organization", "name": "ThePriceChart.com", "url": "https://thepricechart.com" }
+    },
+    "citation": {
+      "@type": "CreativeWork",
+      "name": "ThePriceChart.com Platform Comparison Methodology",
+      "url": "https://thepricechart.com/methodology/"
+    },
+    "sourceOrganization": {
+      "@type": "Organization",
+      "name": "ThePriceChart.com",
+      "url": "https://thepricechart.com"
+    },
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "keywords": [
+      "bid-ask spread",
+      "gold trading",
+      "XAUUSD",
+      "TradFi",
+      "commodity trading costs",
+      "platform comparison"
     ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "Q1 2026 GCTSI Spread Dataset — XAUUSD, XAGUSD, USOIL",
+    "description": "Quarterly bid-ask spread observations for gold, silver, and crude oil across 9 trading platforms. Q1 2026 (January–March).",
+    "url": "https://gctsi.org/reports/q1-2026/",
+    "creator": { "@type": "Organization", "@id": organization.id },
+    "provider": { "@type": "Organization", "name": "ThePriceChart.com", "url": "https://thepricechart.com" },
+    "datePublished": "2026-03-20",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "variableMeasured": [
+      "XAUUSD bid-ask spread",
+      "XAGUSD bid-ask spread",
+      "USOIL bid-ask spread"
+    ],
+    "measurementTechnique": "Real-time bid-ask spread observation via ThePriceChart.com monitoring platform"
   },
   {
     "@context": "https://schema.org",
@@ -41,11 +86,16 @@ const schema = [
   },
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://gctsi.org/#organization",
-    "name": "GCTSI Research Group",
-    "url": "https://gctsi.org",
-    "description": "Independent research group publishing quarterly commodity spread index reports"
+    "@type": organization.type,
+    "@id": organization.id,
+    "name": organization.name,
+    "url": organization.url,
+    "description": organization.description,
+    "email": organization.email,
+    "publishingPrinciples": organization.publishingPrinciples,
+    "ethicsPolicy": organization.ethicsPolicy,
+    "correctionsPolicy": organization.correctionsPolicy,
+    "logo": organization.logo
   }
 ];
 ---
@@ -290,4 +340,11 @@ const schema = [
   <p><em>Research Lead: Zhan He, PhD Candidate, Business Administration, Universiti Kebangsaan Malaysia (UKM). Learn more <a href="/about/">about the GCTSI Research Group</a>.</em></p>
 
   <p>View all published reports in the <a href="/reports/">GCTSI Reports Archive</a>.</p>
+
+  <hr class="section-divider" />
+
+  <div class="cite-box">
+    <p class="cite-label">How to cite this report</p>
+    <p class="cite-text">Zhan He. (2026). Q1 2026 Global TradFi Spread Report: Bid-Ask Spread Analysis for XAUUSD, XAGUSD, and USOIL Across Nine Trading Platforms. GCTSI Research Group. https://gctsi.org/reports/q1-2026/</p>
+  </div>
 </BaseLayout>

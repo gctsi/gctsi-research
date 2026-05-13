@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/global.css';
+import { organization } from '../../data/researcher';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Conflict of Interest Statement — GCTSI",
+    "url": "https://gctsi.org/conflict-of-interest/",
+    "description": "Full disclosure of GCTSI's data sourcing arrangement with ThePriceChart.com and how editorial independence is maintained.",
+    "about": { "@id": organization.id },
+    "publisher": { "@id": organization.id }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": organization.type,
+    "@id": organization.id,
+    "name": organization.name,
+    "url": organization.url,
+    "description": organization.description,
+    "email": organization.email,
+    "publishingPrinciples": organization.publishingPrinciples,
+    "ethicsPolicy": organization.ethicsPolicy,
+    "correctionsPolicy": organization.correctionsPolicy,
+    "logo": organization.logo
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gctsi.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Conflict of Interest", "item": "https://gctsi.org/conflict-of-interest/" }
+    ]
+  }
+];
+---
+
+<BaseLayout
+  title="Conflict of Interest Statement — GCTSI"
+  description="GCTSI's full disclosure on data sourcing, editorial independence, and the relationship with ThePriceChart.com. No commercial compensation has ever been received."
+  schema={schema}
+>
+  <div class="accent-bar"></div>
+  <h1>Conflict of Interest Statement</h1>
+  <p class="subtitle">Full disclosure on data sourcing, commercial relationships, and how GCTSI maintains editorial independence.</p>
+
+  <h2>Why This Page Exists</h2>
+
+  <p>GCTSI publishes research that ranks commercial trading platforms by execution cost. Any research of this kind raises legitimate questions: Who funds the research? Where does the data come from? Could the data source — or any other commercial relationship — bias the conclusions? This page answers those questions directly so that readers can evaluate GCTSI's work with full context.</p>
+
+  <h2>1. Data Source Disclosure</h2>
+
+  <p>GCTSI's primary data source for bid-ask spread observations is <a href="https://thepricechart.com">ThePriceChart.com</a>. ThePriceChart.com is a commercial affiliate comparison site: it earns referral commissions when readers open accounts with brokers and exchanges listed on the site. GCTSI considers this disclosure essential because a reader could reasonably ask whether a commercial site's data could be biased in favour of the platforms that pay it.</p>
+
+  <h2>2. Why This Does Not Compromise GCTSI's Independence</h2>
+
+  <p>Four structural safeguards separate GCTSI's analysis from ThePriceChart.com's commercial interests:</p>
+
+  <ol>
+    <li><strong>GCTSI uses raw spread observations, not rankings or recommendations.</strong> ThePriceChart.com publishes its own platform comparison tables. GCTSI does not use those tables. GCTSI uses only the underlying timestamped bid-ask observations, which are mechanical samples of public quote data — not editorial judgments.</li>
+    <li><strong>GCTSI applies its own statistical methodology.</strong> The <a href="/methodology/">Spread Efficiency Score</a>, the 50/25/25 instrument weighting, the typical-vs-peak segmentation, and the outlier rules described on the <a href="/peer-review/">Data Validation page</a> are all GCTSI's own construction. ThePriceChart.com has no input into how the data is processed.</li>
+    <li><strong>GCTSI reaches its own conclusions.</strong> Platform rankings in GCTSI reports are determined entirely by the formula above. They have not been reviewed, shaped, or approved by ThePriceChart.com prior to publication.</li>
+    <li><strong>GCTSI has never received compensation from ThePriceChart.com.</strong> No payment, sponsorship, advertising revenue, in-kind support, or other consideration has been exchanged. ThePriceChart.com's data is used in the same way an academic researcher cites a publicly available dataset — without payment in either direction.</li>
+  </ol>
+
+  <h2>3. GCTSI's Rankings Differ from ThePriceChart.com's</h2>
+
+  <p>A direct way to see that the two outputs are independent is to compare them. GCTSI ranks platforms by a single quantitative metric — the composite Spread Efficiency Score. ThePriceChart.com presents platforms grouped by category (forex broker vs. crypto exchange) and ordered using its own editorial criteria, which include fees, regulation, leverage availability, and other factors outside GCTSI's scope. The two orderings differ, sometimes substantially. A platform that ranks well on GCTSI's spread-only metric may not appear at the top of ThePriceChart.com's category lists, and vice versa.</p>
+
+  <h2>4. No Other Commercial Relationships</h2>
+
+  <p>GCTSI has no commercial relationship with any of the nine platforms it covers (Bybit, OKX, Bitget, Flipster, Binance, CoinEx, IG, Exness, FXCM). No platform has paid, sponsored, or otherwise compensated GCTSI for inclusion, ranking, or coverage. No platform has been provided with advance access to draft reports. No platform has the ability to influence GCTSI's data collection, methodology, or conclusions.</p>
+
+  <h2>5. Funding</h2>
+
+  <p>GCTSI is self-funded by its Research Lead. The research group does not accept advertising, sponsored content, paid placements, affiliate referrals, or donations from any commercial entity in the financial services industry. Reports are published free of charge under a Creative Commons Attribution 4.0 International licence.</p>
+
+  <h2>6. Researcher Disclosure</h2>
+
+  <p>The GCTSI Research Lead, Zhan He, is a PhD Candidate in Business Administration at Universiti Kebangsaan Malaysia (UKM). He holds no equity, employment, consulting, or advisory relationship with any of the nine platforms covered by GCTSI. He has no holdings in financial products issued by, or trading positions of material size on, any of those platforms that would create a personal financial incentive to favour or disfavour a specific platform's ranking.</p>
+
+  <h2>7. What Would Change This Statement</h2>
+
+  <p>If any of the disclosures above ceased to be accurate — for example, if GCTSI began receiving compensation from ThePriceChart.com, or if the Research Lead took on an advisory role with a covered platform — this page would be updated before the next quarterly report is published, and the change would be flagged prominently in the corresponding report's methodology notes.</p>
+
+  <h2>Contact</h2>
+
+  <p>Questions about this statement, suspected conflicts not disclosed here, or requests for clarification can be sent to <strong>research@gctsi.org</strong>. GCTSI aims to respond to substantive enquiries within five business days. For details on how data is validated before publication, see the <a href="/peer-review/">Data Validation &amp; Peer Review</a> page. For the underlying measurement framework, see the <a href="/methodology/">Methodology</a>.</p>
+
+  <p class="trust-meta">Last reviewed: 14 May 2026.</p>
+</BaseLayout>

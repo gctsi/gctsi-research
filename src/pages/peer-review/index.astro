@@ -1,0 +1,102 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import '../../styles/global.css';
+import { organization } from '../../data/researcher';
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Data Validation & Peer Review — GCTSI",
+    "url": "https://gctsi.org/peer-review/",
+    "description": "How GCTSI validates spread data, detects outliers, and cross-references observations against institutional benchmarks before publication.",
+    "about": { "@id": organization.id },
+    "publisher": { "@id": organization.id }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": organization.type,
+    "@id": organization.id,
+    "name": organization.name,
+    "url": organization.url,
+    "description": organization.description,
+    "email": organization.email,
+    "publishingPrinciples": organization.publishingPrinciples,
+    "ethicsPolicy": organization.ethicsPolicy,
+    "correctionsPolicy": organization.correctionsPolicy,
+    "logo": organization.logo
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://gctsi.org/" },
+      { "@type": "ListItem", "position": 2, "name": "Peer Review", "item": "https://gctsi.org/peer-review/" }
+    ]
+  }
+];
+---
+
+<BaseLayout
+  title="Data Validation & Peer Review Process — GCTSI"
+  description="How the GCTSI Research Group validates bid-ask spread observations: outlier detection, cross-reference against CME and Bloomberg benchmark data, and internal review before publication."
+  schema={schema}
+>
+  <div class="accent-bar"></div>
+  <h1>Data Validation &amp; Peer Review</h1>
+  <p class="subtitle">How GCTSI ensures the integrity of every spread observation before it appears in a quarterly report.</p>
+
+  <h2>Overview</h2>
+
+  <p>GCTSI reports are based on observational data — bid-ask spreads recorded across nine trading platforms in near real time. Because no single data source is infallible, every figure that appears in a quarterly report passes through a multi-stage validation process. This page documents that process so that readers, citing journalists, and academic users can understand exactly what stands behind the numbers.</p>
+
+  <h2>Stage 1: Raw Data Collection</h2>
+
+  <p>All raw spread observations are sourced from <a href="https://thepricechart.com">ThePriceChart.com</a>, which samples bid and ask quotes from each monitored platform at fixed 4-hour intervals during active market sessions. Each observation is timestamped and tagged with the platform, instrument, and session context (e.g., London/New York overlap vs. Asian rollover). GCTSI receives these observations as a structured dataset at the end of each calendar quarter.</p>
+
+  <h2>Stage 2: Cleaning and Outlier Detection</h2>
+
+  <p>Before any spread enters a published report, GCTSI applies the following cleaning rules:</p>
+
+  <ul>
+    <li><strong>Stale-quote filter:</strong> Observations where the bid or ask quote did not change for more than 90 seconds across consecutive samples are flagged as potentially stale and excluded.</li>
+    <li><strong>Negative-spread filter:</strong> Any observation showing a negative spread (a data error or feed inversion) is excluded outright.</li>
+    <li><strong>Statistical outlier detection:</strong> For each platform-instrument-session bucket, observations more than 3 standard deviations from the bucket median are flagged for manual review. Confirmed feed errors are removed; confirmed real spikes (e.g., during news releases) are retained but excluded from the "typical spread" calculation.</li>
+    <li><strong>Coverage threshold:</strong> A platform-instrument pair must have at least 80% of expected samples present in the quarter to be included in the ranking. Below that threshold, the entry is marked as "insufficient data" in the report.</li>
+  </ul>
+
+  <h2>Stage 3: Cross-Reference Against Institutional Benchmarks</h2>
+
+  <p>To reduce dependence on a single data source, GCTSI cross-references ThePriceChart.com observations against publicly available benchmark spread data from CME Group's gold futures market (GC front-month contract) and Bloomberg's commodity composite. Where GCTSI-observed spreads deviate materially from these institutional benchmarks, data points are flagged for manual review before inclusion in quarterly reports.</p>
+
+  <p>"Materially" is operationalised as a deviation greater than 30% from the CME implied spread for gold, or greater than 50% for silver and crude oil (which carry naturally higher dispersion). Flagged points are individually inspected. If the deviation is attributable to a structural feature of the platform (for example, a USDT-settled perpetual carrying a basis-driven premium), the data point is retained with annotation. If the deviation cannot be explained, the data point is excluded.</p>
+
+  <h2>Stage 4: Internal Methodology Review</h2>
+
+  <p>Once the cleaned dataset is assembled, the Research Lead reviews the full report draft against the published <a href="/methodology/">GCTSI Index Methodology</a>. The review checks that:</p>
+
+  <ol>
+    <li>The Spread Efficiency Score formula has been applied consistently across all platforms.</li>
+    <li>Weighting (50% XAUUSD, 25% XAGUSD, 25% USOIL) has been applied correctly in the composite ranking.</li>
+    <li>Any methodology change introduced since the prior quarter is explicitly disclosed.</li>
+    <li>All platform names, account types, and instrument identifiers are consistent with the platform roster.</li>
+  </ol>
+
+  <h2>Stage 5: Pre-Publication Sanity Check</h2>
+
+  <p>Before publication, the draft report is reviewed against the prior quarter's report to identify any unexplained discontinuities in ranking or spread levels. Any unexplained quarter-over-quarter movement greater than 50% on a single platform-instrument pair triggers an additional manual data review. If the movement is confirmed as a real market change, it is annotated in the report's "Key Findings" section.</p>
+
+  <h2>External Peer Review</h2>
+
+  <p>GCTSI is not, at present, a peer-reviewed journal publication. Reports are published as research notes under a Creative Commons Attribution 4.0 International licence. Researchers, journalists, and traders who identify methodological concerns, data errors, or interpretive disagreements are invited to submit feedback to <strong>research@gctsi.org</strong>. Substantive feedback is acknowledged within five business days and incorporated into either an erratum (for confirmed data errors) or a subsequent quarterly report's methodology notes (for methodology refinements).</p>
+
+  <h2>Corrections Policy</h2>
+
+  <p>If a published GCTSI report contains a data error that materially affects the Platform Spread Efficiency Ranking or a Key Findings statement, an erratum is published alongside the original report. The original figures are retained for transparency but visibly annotated as superseded. The full corrections policy is described on the <a href="/about/">About page</a>.</p>
+
+  <hr class="section-divider" />
+
+  <p>For details of the underlying spread measurement framework, see the <a href="/methodology/">GCTSI Index Methodology</a>. For information about commercial relationships and editorial independence, see the <a href="/conflict-of-interest/">Conflict of Interest Statement</a>.</p>
+
+  <p class="trust-meta">Last reviewed: 14 May 2026.</p>
+</BaseLayout>
