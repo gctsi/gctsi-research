@@ -35,7 +35,7 @@ export const organization = {
   publishingPrinciples: "https://gctsi.org/conflict-of-interest/",
   ethicsPolicy: "https://gctsi.org/peer-review/",
   correctionsPolicy: "https://gctsi.org/about/",
-  logo: "https://gctsi.org/favicon.svg",
+  // logo: "https://gctsi.org/gctsi-logo.png",  // add real brand logo to public/ before enabling
 };
 
 // Reusable JSON-LD blocks
@@ -50,7 +50,7 @@ export const organizationSchema = {
   publishingPrinciples: organization.publishingPrinciples,
   ethicsPolicy: organization.ethicsPolicy,
   correctionsPolicy: organization.correctionsPolicy,
-  logo: organization.logo,
+  // logo omitted until real brand asset added to public/
 };
 
 export const personSchema = {
