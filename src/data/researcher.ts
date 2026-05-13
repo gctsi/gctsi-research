@@ -1,5 +1,6 @@
 // Central researcher + organization profile for GCTSI.
 // All pages should import from here so author identity stays consistent.
+// UPDATE the placeholder values below after setting up external profiles.
 
 export const researcher = {
   name: "Zhan He",
@@ -7,18 +8,21 @@ export const researcher = {
   affiliation: "Universiti Kebangsaan Malaysia (UKM)",
   description:
     "Research Lead at GCTSI Research Group, specialising in financial market microstructure and commodity trading cost analysis.",
-  // UPDATE THESE after setup:
-  orcid: "https://orcid.org/PLACEHOLDER",
-  googleScholar: "https://scholar.google.com/citations?user=PLACEHOLDER",
+  // Replace each value with the real URL once the profile is live.
+  // Leave as empty string "" to exclude from sameAs output.
+  orcid: "",           // e.g. "https://orcid.org/0009-0000-XXXX-XXXX"
+  googleScholar: "",   // e.g. "https://scholar.google.com/citations?user=XXXXXXXX"
   linkedin: "https://www.linkedin.com/in/zhan-he-research/",
-  ssrn: "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=PLACEHOLDER",
+  ssrn: "",            // e.g. "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=XXXXXXX"
 };
 
+// Only include sameAs entries that have real URLs (non-empty strings)
 export const researcherSameAs = [
   researcher.orcid,
   researcher.googleScholar,
   researcher.linkedin,
-];
+  researcher.ssrn,
+].filter(Boolean);
 
 export const organization = {
   name: "GCTSI Research Group",
@@ -31,7 +35,7 @@ export const organization = {
   publishingPrinciples: "https://gctsi.org/conflict-of-interest/",
   ethicsPolicy: "https://gctsi.org/peer-review/",
   correctionsPolicy: "https://gctsi.org/about/",
-  logo: "https://gctsi.org/gctsi-logo.png",
+  logo: "https://gctsi.org/favicon.svg",
 };
 
 // Reusable JSON-LD blocks
